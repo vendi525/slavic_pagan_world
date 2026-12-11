@@ -17,15 +17,15 @@ This is the person responsible for your data under the GDPR.
 
 ## Cookies
 
-The first time you visit, the site asks if you are okay with cookies. Your answer is saved in your own browser, so you only get asked once. You can change it anytime under "Cookie settings" at the bottom of every page.
-
-If you say no, the site sets no tracking cookies.
+This site sets no cookies and doesn't track you from site to site. That's why there is no cookie banner.
 
 ## Analytics
 
-If you say yes to cookies, the site uses Google Analytics to count visits and see which pages people read. It shows things like your rough location, device and the pages you visited, but not your name or email. Google Analytics only loads after you say yes. If you change your answer to no later, it stops and its cookies are deleted.
+To see how many people visit and which pages they read, the site uses [Cloudflare Web Analytics](https://www.cloudflare.com/web-analytics/). It uses no cookies and doesn't recognise you on your next visit. It shows things like the page, the country, the type of device and the site you came from, but not who you are.
 
-Google processes this data for me. You can read more in [Google's privacy policy](https://policies.google.com/privacy).
+The site also counts a few clicks: the Etsy buttons, guide downloads, newsletter signups, language changes, video plays and links to other sites. For each click it saves only what was clicked, the page, the language, the country and the site you came from. No cookies, no IP address, nothing that identifies you. This is stored with Cloudflare, under [Cloudflare's privacy policy](https://www.cloudflare.com/privacypolicy/).
+
+I also use Google Search Console, which shows me which Google searches led people to this site. Google collects that on its own search pages; the site itself sends nothing to Google.
 
 ## Newsletter
 

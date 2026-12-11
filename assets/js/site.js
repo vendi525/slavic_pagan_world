@@ -1,62 +1,47 @@
 (function () {
-  var GA_ID = "G-1KZQ908ZL0";
-  var KEY = "cookiesAccepted";
+  // Event tracking: counts clicks that matter (Etsy buttons, guide downloads, newsletter
+  // signups, language changes, links to other sites, video plays). Sent to /api/event
+  // (functions/api/event.js), stored in Cloudflare D1. No cookies, nothing personal.
+  // Page views themselves are counted by Cloudflare Web Analytics, added by Cloudflare.
+  var pageLang = document.documentElement.lang || "en";
 
-  function getChoice() {
-    try { return localStorage.getItem(KEY); } catch (e) { return null; }
+  function track(name, label) {
+    try {
+      var body = JSON.stringify({
+        event: name,
+        label: label || "",
+        page: location.pathname,
+        lang: pageLang,
+        ref: document.referrer
+      });
+      if (navigator.sendBeacon) {
+        navigator.sendBeacon("/api/event", new Blob([body], { type: "text/plain" }));
+      } else {
+        fetch("/api/event", { method: "POST", body: body, keepalive: true });
+      }
+    } catch (e) {}
   }
 
-  function setChoice(value) {
-    try { localStorage.setItem(KEY, value); } catch (e) {}
-  }
+  document.addEventListener("click", function (event) {
+    var link = event.target.closest && event.target.closest("a[href]");
+    if (!link) return;
+    var url;
+    try { url = new URL(link.href, location.href); } catch (e) { return; }
+    var host = url.hostname.replace(/^www\./, "");
 
-  function loadAnalytics() {
-    window["ga-disable-" + GA_ID] = false;
-    if (window.GA4Loaded) return;
-    window.GA4Loaded = true;
-    window.dataLayer = window.dataLayer || [];
-    window.gtag = function () { window.dataLayer.push(arguments); };
-    window.gtag("js", new Date());
-    window.gtag("config", GA_ID);
-    var script = document.createElement("script");
-    script.src = "https://www.googletagmanager.com/gtag/js?id=" + GA_ID;
-    script.async = true;
-    document.head.appendChild(script);
-  }
-
-  function stopAnalytics() {
-    window["ga-disable-" + GA_ID] = true;
-    var parts = location.hostname.split(".");
-    var domain = "." + parts.slice(-2).join(".");
-    document.cookie.split(";").forEach(function (cookie) {
-      var name = cookie.split("=")[0].trim();
-      if (name.indexOf("_ga") !== 0) return;
-      var expired = name + "=; expires=Thu, 01 Jan 1970 00:00:00 GMT; path=/";
-      document.cookie = expired;
-      document.cookie = expired + "; domain=" + domain;
-    });
-  }
-
-  var banner = document.getElementById("cookie-banner");
-  var choice = getChoice();
-
-  if (choice === "yes") loadAnalytics();
-  if (choice !== "yes" && choice !== "no") banner.hidden = false;
-
-  document.getElementById("accept-cookies").addEventListener("click", function () {
-    setChoice("yes");
-    loadAnalytics();
-    banner.hidden = true;
-  });
-
-  document.getElementById("reject-cookies").addEventListener("click", function () {
-    setChoice("no");
-    stopAnalytics();
-    banner.hidden = true;
-  });
-
-  document.querySelectorAll("[data-cookie-settings]").forEach(function (button) {
-    button.addEventListener("click", function () { banner.hidden = false; });
+    if (url.protocol === "mailto:") return track("email_click", url.pathname);
+    if (/(^|\.)etsy\.com$/.test(host)) {
+      var row = link.closest(".buy-row");
+      var name = row && row.querySelector(".buy-option-name");
+      return track("etsy_click", (name ? name.textContent.trim() + " | " : "") + url.pathname);
+    }
+    if (url.origin === location.origin) {
+      if (/\/assets\/guide\/.+\.pdf$/i.test(url.pathname)) return track("guide_download", url.pathname);
+      if (/\.(pdf|zip|png|jpe?g)$/i.test(url.pathname) && link.hasAttribute("download")) return track("file_download", url.pathname);
+      if (link.closest(".language-menu")) return track("language_switch", pageLang + " > " + (link.getAttribute("hreflang") || ""));
+      return;
+    }
+    if (/^https?:$/.test(url.protocol)) track("outbound_click", host + url.pathname);
   });
 
   document.querySelectorAll(".product-gallery").forEach(function (gallery) {
@@ -116,6 +101,7 @@
         .then(function (response) { return response.json(); })
         .then(function (result) {
           if (!result.ok) throw new Error("rejected");
+          track("newsletter_signup", location.pathname);
           status.textContent = text.thanks;
           form.reset();
         })
@@ -156,6 +142,7 @@
 
   document.querySelectorAll(".video").forEach(function (video) {
     video.querySelector(".video-play").addEventListener("click", function () {
+      track("video_play", video.dataset.youtubeId || video.dataset.youtubePlaylist || "");
       var frame = document.createElement("iframe");
       frame.src = video.dataset.youtubePlaylist
         ? "https://www.youtube-nocookie.com/embed/videoseries?list=" + encodeURIComponent(video.dataset.youtubePlaylist) + "&autoplay=1"

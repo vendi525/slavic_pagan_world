@@ -19,6 +19,7 @@ exclude:
   - Gemfile.lock
   - vendor
   - tools
+  - functions
 permalink: /wiki/:title/
 # Czech articles: _cs_posts/, same file names and slugs as the English ones in _posts/.
 # URL: /cs/wiki/<english-slug>/

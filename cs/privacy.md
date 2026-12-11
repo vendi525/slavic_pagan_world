@@ -18,15 +18,15 @@ Podle GDPR jsem za vaše údaje odpovědná já.
 
 ## Cookies
 
-Při první návštěvě se vás stránky zeptají, zda souhlasíte s cookies. Vaše odpověď se uloží ve vašem prohlížeči, takže se ptám jen jednou. Změnit ji můžete kdykoli přes „Nastavení cookies“ dole na každé stránce.
-
-Pokud odmítnete, stránky neukládají žádné sledovací cookies.
+Tyto stránky neukládají žádné cookies a nesledují vás napříč weby. Proto tu není ani lišta se souhlasem s cookies.
 
 ## Analytika
 
-Pokud cookies povolíte, stránky používají Google Analytics, abych viděla počet návštěv a které stránky lidé čtou. Ukazuje to například vaši přibližnou polohu, zařízení a navštívené stránky, ale ne vaše jméno ani e-mail. Google Analytics se načte až po vašem souhlasu. Pokud ho později odvoláte, měření se zastaví a jeho cookies se smažou.
+Abych viděla, kolik lidí stránky navštíví a co čtou, používám [Cloudflare Web Analytics](https://www.cloudflare.com/web-analytics/). Nepoužívá cookies a při další návštěvě vás nepozná. Ukazuje například stránku, zemi, typ zařízení a web, ze kterého jste přišli, ale ne to, kdo jste.
 
-Google tato data zpracovává pro mě. Více najdete v [zásadách ochrany soukromí Googlu](https://policies.google.com/privacy?hl=cs).
+Stránky také počítají několik kliknutí: tlačítka Etsy, stažení průvodce, přihlášení k newsletteru, změnu jazyka, spuštění videa a odkazy na jiné weby. U každého kliknutí se uloží jen to, na co jste klikli, stránka, jazyk, země a web, ze kterého jste přišli. Žádné cookies, žádná IP adresa, nic, co by vás identifikovalo. Data jsou uložená u Cloudflare podle [zásad ochrany soukromí Cloudflare](https://www.cloudflare.com/privacypolicy/).
+
+Používám také Google Search Console, která mi ukazuje, jakým vyhledáváním na Googlu k mým stránkám lidé přišli. Google to zjišťuje na svých vlastních stránkách s výsledky; tyto stránky Googlu nic neposílají.
 
 ## Newsletter
 

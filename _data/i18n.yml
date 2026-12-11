@@ -54,11 +54,6 @@ en:
   find_me: Find me elsewhere
   legal_label: Legal
   privacy: Privacy
-  cookie_settings: Cookie settings
-  cookie_question: Are you okay with cookies?
-  cookie_yes: It's fine
-  cookie_no: Sadly, no
-  cookie_label: Cookie choice
   play_video: ▶ Play video
   video_note: Loads from YouTube
   newsletter_title: 🍄 Slavic holidays and old stories by email
@@ -113,11 +108,6 @@ cs:
   find_me: Najdete mě také
   legal_label: Právní informace
   privacy: Ochrana soukromí
-  cookie_settings: Nastavení cookies
-  cookie_question: Souhlasíte s cookies?
-  cookie_yes: Ano, souhlasím
-  cookie_no: Raději ne
-  cookie_label: Volba cookies
   play_video: ▶ Přehrát video
   video_note: Video se načte z YouTube (v angličtině)
   newsletter_title: 🍄 Slovanské svátky a staré příběhy e-mailem
@@ -177,11 +167,6 @@ pl:
   find_me: "Znajdziesz mnie też tutaj"
   legal_label: "Informacje prawne"
   privacy: "Prywatność"
-  cookie_settings: "Ustawienia cookies"
-  cookie_question: "Czy zgadzasz się na pliki cookies?"
-  cookie_yes: "Tak, zgadzam się"
-  cookie_no: "Raczej nie"
-  cookie_label: "Wybór cookies"
   play_video: "▶ Odtwórz film"
   video_note: "Film wczytuje się z YouTube (po angielsku)"
   newsletter_title: "🍄 Słowiańskie święta i dawne opowieści e-mailem"
@@ -263,11 +248,6 @@ sk:
   find_me: "Nájdete ma aj tu"
   legal_label: "Právne informácie"
   privacy: "Ochrana súkromia"
-  cookie_settings: "Nastavenia cookies"
-  cookie_question: "Súhlasíte s cookies?"
-  cookie_yes: "Áno, súhlasím"
-  cookie_no: "Radšej nie"
-  cookie_label: "Voľba cookies"
   play_video: "▶ Prehrať video"
   video_note: "Video sa načíta z YouTube (v angličtine)"
   newsletter_title: "🍄 Slovanské sviatky a staré príbehy e-mailom"
@@ -349,11 +329,6 @@ bs:
   find_me: "Pronađite me i ovdje"
   legal_label: "Pravne informacije"
   privacy: "Privatnost"
-  cookie_settings: "Postavke kolačića"
-  cookie_question: "Slažete li se s kolačićima?"
-  cookie_yes: "Da, slažem se"
-  cookie_no: "Radije ne"
-  cookie_label: "Izbor kolačića"
   play_video: "▶ Pokreni video"
   video_note: "Video se učitava s YouTubea (na engleskom)"
   newsletter_title: "🍄 Slavenski praznici i stare priče putem e-maila"
@@ -435,11 +410,6 @@ hr:
   find_me: "Pronađite me i ovdje"
   legal_label: "Pravne informacije"
   privacy: "Privatnost"
-  cookie_settings: "Postavke kolačića"
-  cookie_question: "Slažete li se s kolačićima?"
-  cookie_yes: "Da, slažem se"
-  cookie_no: "Radije ne"
-  cookie_label: "Odabir kolačića"
   play_video: "▶ Pokreni video"
   video_note: "Video se učitava s YouTubea (na engleskom)"
   newsletter_title: "🍄 Slavenski blagdani i stare priče e-poštom"
@@ -521,11 +491,6 @@ sl:
   find_me: "Najdete me tudi tukaj"
   legal_label: "Pravne informacije"
   privacy: "Zasebnost"
-  cookie_settings: "Nastavitve piškotkov"
-  cookie_question: "Se strinjate s piškotki?"
-  cookie_yes: "Da, se strinjam"
-  cookie_no: "Raje ne"
-  cookie_label: "Izbira piškotkov"
   play_video: "▶ Predvajaj video"
   video_note: "Video se naloži z YouTuba (v angleščini)"
   newsletter_title: "🍄 Slovanski prazniki in stare zgodbe po e-pošti"
@@ -607,11 +572,6 @@ bg:
   find_me: "Намерете ме и тук"
   legal_label: "Правна информация"
   privacy: "Поверителност"
-  cookie_settings: "Настройки за бисквитки"
-  cookie_question: "Приемате ли бисквитките?"
-  cookie_yes: "Да, приемам"
-  cookie_no: "По-добре не"
-  cookie_label: "Избор за бисквитки"
   play_video: "▶ Пусни видеото"
   video_note: "Видеото се зарежда от YouTube (на английски)"
   newsletter_title: "🍄 Славянски празници и стари истории по имейл"
@@ -693,11 +653,6 @@ mk:
   find_me: "Најдете ме и тука"
   legal_label: "Правни информации"
   privacy: "Приватност"
-  cookie_settings: "Поставки за колачиња"
-  cookie_question: "Дали се согласувате со колачиња?"
-  cookie_yes: "Да, се согласувам"
-  cookie_no: "Подобро не"
-  cookie_label: "Избор за колачиња"
   play_video: "▶ Пушти видео"
   video_note: "Видеото се вчитува од YouTube (на англиски)"
   newsletter_title: "🍄 Словенски празници и стари приказни по е-пошта"
@@ -779,11 +734,6 @@ sr:
   find_me: "Пронађите ме и овде"
   legal_label: "Правне информације"
   privacy: "Приватност"
-  cookie_settings: "Подешавања колачића"
-  cookie_question: "Да ли се слажете са колачићима?"
-  cookie_yes: "Да, слажем се"
-  cookie_no: "Радије не"
-  cookie_label: "Избор колачића"
   play_video: "▶ Пусти видео"
   video_note: "Видео се учитава са Јутјуба (на енглеском)"
   newsletter_title: "🍄 Словенски празници и старе приче имејлом"
@@ -865,11 +815,6 @@ be:
   find_me: "Знайдзіце мяне таксама тут"
   legal_label: "Прававая інфармацыя"
   privacy: "Прыватнасць"
-  cookie_settings: "Налады cookie"
-  cookie_question: "Вы згодныя на cookie?"
-  cookie_yes: "Так, згаджаюся"
-  cookie_no: "Лепш не"
-  cookie_label: "Выбар cookie"
   play_video: "▶ Прайграць відэа"
   video_note: "Відэа загружаецца з YouTube (па-англійску)"
   newsletter_title: "🍄 Славянскія святы і старыя гісторыі па электроннай пошце"
@@ -951,11 +896,6 @@ ru:
   find_me: "Найдите меня также здесь"
   legal_label: "Правовая информация"
   privacy: "Конфиденциальность"
-  cookie_settings: "Настройки cookie"
-  cookie_question: "Вы согласны на cookie?"
-  cookie_yes: "Да, принимаю"
-  cookie_no: "Лучше нет"
-  cookie_label: "Выбор cookie"
   play_video: "▶ Воспроизвести видео"
   video_note: "Видео загружается с YouTube (на английском)"
   newsletter_title: "🍄 Славянские праздники и старые истории по почте"
@@ -1037,11 +977,6 @@ uk:
   find_me: "Знайдіть мене також тут"
   legal_label: "Правова інформація"
   privacy: "Конфіденційність"
-  cookie_settings: "Налаштування cookie"
-  cookie_question: "Ви погоджуєтеся на cookie?"
-  cookie_yes: "Так, погоджуюся"
-  cookie_no: "Краще ні"
-  cookie_label: "Вибір cookie"
   play_video: "▶ Відтворити відео"
   video_note: "Відео завантажується з YouTube (англійською)"
   newsletter_title: "🍄 Слов’янські свята та давні історії поштою"

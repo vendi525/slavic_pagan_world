@@ -549,29 +549,6 @@ a:hover { color: var(--accent-hover); }
 .video-caption { margin-top: calc(-1 * var(--space-2)); }
 .video iframe { width: 100%; height: 100%; border: 0; }
 
-/* Cookie banner */
-.cookie-banner {
-  position: fixed;
-  right: var(--space-2);
-  bottom: var(--space-2);
-  left: var(--space-2);
-  z-index: 10;
-  display: flex;
-  flex-direction: column;
-  gap: 0.75rem;
-  max-width: 32rem;
-  margin: 0 auto;
-  padding: var(--space-2);
-  background: var(--ink);
-  border: 1px solid var(--accent);
-  border-radius: var(--radius);
-  box-shadow: 0 6px 24px rgba(40, 28, 19, 0.6);
-  text-align: center;
-}
-.cookie-banner p { margin: 0; }
-.cookie-buttons { display: grid; grid-template-columns: 1fr 1fr; gap: 0.75rem; }
-.cookie-buttons .btn { padding-inline: 0.5rem; }
-
 .link-button {
   padding: 0.5rem 0.25rem;
   border: 0;
@@ -658,7 +635,7 @@ a:hover { color: var(--accent-hover); }
 }
 
 /* Wiki and articles: dark text on light parchment, engravings inverted, easier to read for long.
-   Only the page body changes; header, footer and cookie banner stay dark. */
+   Only the page body changes; header and footer stay dark. */
 .theme-wiki { background: #f6ecd6; }
 .theme-wiki::before {
   background:
