@@ -1,42 +1,33 @@
 {%- comment -%}
-Shop page for the languages that sell the English calendar (all but en and cs).
-All texts come from _data/i18n.yml; prices and Etsy links from _data/products.yml. Used by <code>/shop.html.
+The shop, for every language that sells the English calendar (all but cs).
+All texts come from _data/i18n.yml; prices and Etsy links from _data/products.yml. Used by /shop/ and <code>/shop/.
 {%- endcomment -%}
 {% include i18n.html %}
 {% assign calendar = site.data[t.products].first %}
-<section class="hero">
+<section class="shop-hero">
   {% include product-gallery.html product=calendar picks=",0,3,5,9," eager=true %}
-  <div class="hero-text">
+  <div class="shop-buy">
     <h1>{{ t.calendar_title }}</h1>
     <p class="hero-tagline">{{ t.calendar_tagline }}</p>
-    <p><strong>{{ t.english_edition }}</strong></p>
+    {% if t.english_edition != "" %}<p class="shop-edition-note">{{ t.english_edition }}</p>{% endif %}
+    <h2 class="shop-choose">{{ t.shop_choose }}</h2>
     {% include buy-box.html product=calendar %}
   </div>
 </section>
 
-<section class="section details">
-  <div>
-    <h2>{{ t.inside_title }}</h2>
+{% include shop-months.html product=calendar %}
+
+<section class="section shop-about">
+  <h2>{{ t.inside_title }}</h2>
+  <div class="shop-about-columns">
+    <p>{{ t.inside_text }}</p>
     <ul>
       {% for item in t.inside_items %}<li>{{ item }}</li>
-      {% endfor %}
-    </ul>
-    <p>{{ t.inside_text }}</p>
-  </div>
-  <div>
-    <h2>{{ t.formats_title }}</h2>
-    <ul>
-      {% for item in t.format_items %}<li>{{ item }}</li>
       {% endfor %}
     </ul>
   </div>
 </section>
 
 {% include poster-preview.html product=calendar %}
-
-<section class="section buy-again">
-  <h2>{{ t.calendar_title }}</h2>
-  {% include buy-box.html product=calendar %}
-</section>
 
 <div class="section">{% include newsletter-box.html %}</div>

@@ -1,13 +1,18 @@
 {%- include i18n.html -%}
 {% assign product = include.product %}
-{% comment %} One box per format (printed, digital, poster), each with its price and its own Etsy button.
-Labels are translated through "formats" in _data/i18n.yml when the language has them. {% endcomment %}
-<div class="buy-options">
+{% comment %} One row per format (printed, digital, poster): name, what it is, price and its own Etsy button.
+Labels are translated through "formats" in _data/i18n.yml; the short line under each name is format_items, in the same order. {% endcomment %}
+{% if product.formats.size > 0 %}
+<ul class="buy-list">
   {% for format in product.formats %}
-  <div class="buy-option">
-    <p class="buy-option-name">{{ t.formats[format.label] | default: format.label }}</p>
-    {% if format.price != "" %}<p class="product-price">{{ format.price }}</p>{% endif %}
+  <li class="buy-row">
+    <div class="buy-row-text">
+      <p class="buy-option-name">{{ t.formats[format.label] | default: format.label }}</p>
+      {% if t.format_items[forloop.index0] %}<p class="buy-row-detail">{{ t.format_items[forloop.index0] }}</p>{% endif %}
+    </div>
+    {% if format.price != "" %}<p class="buy-row-price">{{ format.price }}</p>{% endif %}
     <a class="btn {% if forloop.first %}btn-primary{% else %}btn-secondary{% endif %}" href="{{ format.etsy_url }}">{{ t.formats[format.button_label] | default: format.button_label }}</a>
-  </div>
+  </li>
   {% endfor %}
-</div>
+</ul>
+{% endif %}

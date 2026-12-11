@@ -1,0 +1,12 @@
+{%- include i18n.html -%}
+{%- comment -%} All twelve months as a row of small pictures; each opens the full page. {%- endcomment -%}
+{%- assign pages = site.data[include.product.gallery] -%}
+{%- if pages -%}
+<section class="section shop-months">
+  <h2>{{ t.shop_months }}</h2>
+  <ul class="month-grid">
+    {% for month in pages %}<li><a href="{{ month.image }}"><img src="{{ month.image | replace: '.webp', '-thumb.webp' }}" alt="{{ month.alt }}" loading="lazy"></a></li>
+    {% endfor %}
+  </ul>
+</section>
+{%- endif -%}

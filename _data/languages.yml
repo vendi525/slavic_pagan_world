@@ -1,54 +1,41 @@
 # Languages of the site, in the order of the language menu (English, then West, South and East Slavic).
-# flag: file in /assets/images/flags/ (country code). home: the language's home page. name: shown in the menu, in its own language.
+# home: the language's home page. name: shown in the menu, in its own language.
 - code: en
-  flag: gb
   name: English
   home: /
 - code: cs
-  flag: cz
   name: Čeština
   home: /cs/
 - code: pl
-  flag: pl
   name: Polski
   home: /pl/
 - code: sk
-  flag: sk
   name: Slovenčina
   home: /sk/
 - code: bs
-  flag: ba
   name: Bosanski
   home: /bs/
 - code: hr
-  flag: hr
   name: Hrvatski
   home: /hr/
 - code: sl
-  flag: si
   name: Slovenščina
   home: /sl/
 - code: bg
-  flag: bg
   name: Български
   home: /bg/
 - code: mk
-  flag: mk
   name: Македонски
   home: /mk/
 - code: sr
-  flag: rs
   name: Српски
   home: /sr/
 - code: be
-  flag: by
   name: Беларуская
   home: /be/
 - code: ru
-  flag: ru
   name: Русский
   home: /ru/
 - code: uk
-  flag: ua
   name: Українська
   home: /uk/
