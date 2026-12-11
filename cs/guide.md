@@ -20,22 +20,22 @@ Průvodce ke kalendáři **Kolo Svaroga 2027 – staroslovanský kalendář**.
 - **Mokoš:** Matka osudu, která spřádá nitě lidských osudů a bdí nad ženskou prací a domácím krbem.
 - **Svarog:** Nebeský bůh kovář, který kuje hvězdy a zimní slunce.
 - **Morana:** Bohyně zimy, chladu a smrti, která svým mrazem zastavuje vody a tvrdí zemi.
-- **Veles:** Bůh podsvětí, magie a dobytka, který 31. října otevírá brány mezi světy.
+- **Veles:** Bůh podsvětí, magie a dobytka, který otevírá brány mezi světy.
 - **Koleda (Koljada):** Novorozený bůh slunce, který se o zimním slunovratu zjevuje jako dítě a přináší zpět světlo.
 - **Ovseň:** Božský stavitel mostů, který jede na kanci a převádí svět z léta do podzimu.
 
 ## Svátky a slavnosti
 
-- **Hromnice:** Svátek svící hromniček, které chrání dům před bouří a bleskem; lidový konec vánočního období.
-- **Masopust:** Čas zabijaček, zábav a maškarních průvodů, kterým se loučí zima a vítá jaro.
-- **Smrtná neděle:** Den, kdy se slaměná Morana vynáší ze vsi a hází do vody, aby odnesla zimu; dívky pak přinášejí zelené léto.
-- **Velikonoční pondělí:** Pomlázka z mladých prutů předává sílu nového růstu.
-- **Filipojakubská noc:** Noc ohňů a pálení čarodějnic na prahu května.
-- **Svatojánská noc:** Nejkratší noc roku s ohni, léčivými bylinami a věštbami, kdy prý kvete kapradí.
-- **Dožínky:** Slavnost konce žní s dožínkovým věncem, posledním snopem a hostinou.
-- **Dušičky:** Noc, kdy se duše předků vracejí domů; lidé jim zapalují svíce a nechávají jídlo.
-- **Lucie:** Den, který „noci upije, ale dne nepřidá“; dávný zimní slunovrat a ochrana před zlými silami.
-- **Koleda:** Obchůzky s písněmi a přáními o Vánocích, Novém roce a Třech králích.
+- **Hromnice:** Svátek svící hromniček, které měly chránit dům před bouří a bleskem a svítily nemocným a umírajícím; tradiční konec vánočního období.
+- **Masopust:** Čas zabijaček, zábav a maškarních průvodů od Tří králů do Popeleční středy, poslední veselí před postem a lidově i loučení se zimou.
+- **Smrtná neděle:** Den, kdy děvčata vynášela ze vsi smrtku (Mařenu, Moranu), házela ji do vody nebo ji pálila a pak přinášela do vsi zelené léto. Dnes Moranu vynášejí hlavně školy a obce.
+- **Velikonoční pondělí:** Chlapci chodí s pomlázkou z mladých prutů, která podle lidové víry předávala sílu nového růstu; děvčata jim dávají vajíčka.
+- **Filipojakubská noc:** Noc, kdy lidé chránili dobytek a stavení před čarodějnicemi; dnes se po celé zemi pálí ohně a slaměné čarodějnice.
+- **Svatojánská noc:** Podle lidového podání nejkratší noc roku: ohně na kopcích, sbírání léčivých bylin a dívčí věštby z věnečků; tehdy prý kvete kapradí.
+- **Dožínky:** Slavnost konce žní s dožínkovým věncem, posledním snopem a hostinou. Dnes je slaví obce i kraje průvodem a předáním věnce.
+- **Dušičky:** Památka zesnulých, 2. listopadu. Podle staré lidové víry se v noci z 1. na 2. listopadu vracely duše zemřelých domů; v oknech jim hořely svíce a na stole zůstávaly zbytky večeře. Dnes lidé zdobí hroby a zapalují na nich svíčky.
+- **Lucie:** Den, který „noci upije, ale dne nepřidá“; ve starém kalendáři připadal blízko nejkratšího dne. Lucky v bílém hlídaly, aby se nepředlo, a lidé se chránili před čarodějnicemi.
+- **Koleda:** Obchůzky s písněmi a přáními za drobný dar, hlavně od Štědrého dne do Tří králů; koledovalo se i o Velikonocích a o dalších svátcích.
 
 ## Mýtické pojmy a symboly
 
