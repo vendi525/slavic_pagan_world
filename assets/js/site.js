@@ -168,6 +168,48 @@
     });
   });
 
+  // Wiki search: filters every article of this language as you type.
+  // Ignores case and accents (so "bozic" finds "Božič"); the form sends ?q= to the wiki home from article pages.
+  var results = document.querySelector("[data-wiki-results]");
+  if (results) {
+    var index = document.querySelector("[data-wiki-index]");
+    var empty = results.querySelector("[data-wiki-empty]");
+    var items = results.querySelectorAll(".wiki-item");
+    var fold = function (text) {
+      return text.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "");
+    };
+    items.forEach(function (item) { item.dataset.search = fold(item.dataset.search); });
+    var search = function (query) {
+      var words = fold(query).trim().split(/\s+/).filter(Boolean);
+      if (!words.length) {
+        results.hidden = true;
+        index.hidden = false;
+        return;
+      }
+      var shown = 0;
+      items.forEach(function (item) {
+        var match = words.every(function (word) { return item.dataset.search.indexOf(word) !== -1; });
+        item.hidden = !match;
+        if (match) shown++;
+      });
+      empty.hidden = shown > 0;
+      results.hidden = false;
+      index.hidden = true;
+    };
+    document.querySelectorAll("[data-wiki-search]").forEach(function (form) {
+      var input = form.querySelector("input");
+      var start = new URLSearchParams(location.search).get("q");
+      if (start) { input.value = start; search(start); }
+      input.addEventListener("input", function () { search(input.value); });
+      form.addEventListener("submit", function (event) {
+        event.preventDefault();
+        search(input.value);
+        var first = results.querySelector(".wiki-item:not([hidden]) a");
+        if (first) first.focus();
+      });
+    });
+  }
+
   // Language menu: close it when clicking elsewhere or pressing Escape.
   document.querySelectorAll(".language-menu").forEach(function (menu) {
     document.addEventListener("click", function (event) {

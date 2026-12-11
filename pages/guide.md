@@ -1,6 +1,7 @@
 ---
 ref: guide # the same ref links the translations of this page
 layout: page
+class: guide-page # wider page, terms shown as cards
 title: "Guide to the Slavic Gods and Pagan Holidays"
 description: "The free guide to the Kolo Svaroga 2027 Slavic pagan calendar: the Slavic gods, the pagan holidays of the old Slavic year, and the myths and symbols behind them."
 permalink: /guide/
@@ -9,14 +10,15 @@ permalink: /guide/
 The guide to the **Kolo Svaroga 2027 Slavic pagan calendar**: who the Slavic gods are, what each pagan holiday celebrates, and what the mythic words in the monthly stories mean.
 
 <div class="guide-download">
-  <div class="art-card product-gallery guide-preview">
-    <a href="/assets/guide/kolo-svaroga-2027-guide-en.pdf"><img class="gallery-main" src="/assets/guide/kolo-svaroga-2027-guide-en-1.webp" alt="Free guide, page 1: the Slavic gods, holidays and mythic words" loading="lazy"></a>
-    <ul class="gallery-thumbs">
-      <li><a href="/assets/guide/kolo-svaroga-2027-guide-en-1.webp" aria-current="true"><img src="/assets/guide/kolo-svaroga-2027-guide-en-1-thumb.webp" alt="Free guide, page 1: the Slavic gods, holidays and mythic words" loading="lazy"></a></li>
-      <li><a href="/assets/guide/kolo-svaroga-2027-guide-en-2.webp"><img src="/assets/guide/kolo-svaroga-2027-guide-en-2-thumb.webp" alt="Free guide, page 2: the Slavic gods, holidays and mythic words" loading="lazy"></a></li>
-    </ul>
+  <a class="guide-pages" href="/assets/guide/kolo-svaroga-2027-guide-en.pdf" aria-label="Download the free guide (PDF)">
+    <img class="guide-page-back" src="/assets/guide/kolo-svaroga-2027-guide-en-2-thumb.webp" alt="Free guide, page 2" width="240" height="339" loading="lazy">
+    <img class="guide-page-front" src="/assets/guide/kolo-svaroga-2027-guide-en-1.webp" alt="Free guide, page 1: the Slavic gods, holidays and mythic words" width="900" height="1273" loading="lazy">
+  </a>
+  <div class="guide-download-text">
+    <p class="guide-download-title">Free PDF guide</p>
+    <p>Two pages with every god, holiday and mythic word from the calendar. Print it and keep it next to your calendar, or save it on your phone.</p>
+    <a class="btn btn-primary" href="/assets/guide/kolo-svaroga-2027-guide-en.pdf" download>Download the free guide (PDF)</a>
   </div>
-  <a class="btn btn-primary" href="/assets/guide/kolo-svaroga-2027-guide-en.pdf" download>Download the free guide (PDF)</a>
 </div>
 
 ## Deities

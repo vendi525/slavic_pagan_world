@@ -2,6 +2,7 @@
 ref: guide
 lang: cs
 layout: page
+class: guide-page # wider page, terms shown as cards
 title: "Průvodce bohy a svátky"
 description: "Průvodce ke kalendáři Kolo Svaroga 2027: staroslovanští bohové, české lidové svátky a mýtické pojmy."
 permalink: /cs/guide/
@@ -12,14 +13,15 @@ redirect_from:
 Průvodce ke kalendáři **Kolo Svaroga 2027 – staroslovanský kalendář**.
 
 <div class="guide-download">
-  <div class="art-card product-gallery guide-preview">
-    <a href="/assets/guide/kolo-svaroga-2027-guide-cs.pdf"><img class="gallery-main" src="/assets/guide/kolo-svaroga-2027-guide-cs-1.webp" alt="Průvodce zdarma, strana 1: bohové, svátky a mýtické pojmy" loading="lazy"></a>
-    <ul class="gallery-thumbs">
-      <li><a href="/assets/guide/kolo-svaroga-2027-guide-cs-1.webp" aria-current="true"><img src="/assets/guide/kolo-svaroga-2027-guide-cs-1-thumb.webp" alt="Průvodce zdarma, strana 1: bohové, svátky a mýtické pojmy" loading="lazy"></a></li>
-      <li><a href="/assets/guide/kolo-svaroga-2027-guide-cs-2.webp"><img src="/assets/guide/kolo-svaroga-2027-guide-cs-2-thumb.webp" alt="Průvodce zdarma, strana 2: bohové, svátky a mýtické pojmy" loading="lazy"></a></li>
-    </ul>
+  <a class="guide-pages" href="/assets/guide/kolo-svaroga-2027-guide-cs.pdf" aria-label="Stáhnout průvodce zdarma (PDF)">
+    <img class="guide-page-back" src="/assets/guide/kolo-svaroga-2027-guide-cs-2-thumb.webp" alt="Průvodce zdarma, strana 2" width="240" height="339" loading="lazy">
+    <img class="guide-page-front" src="/assets/guide/kolo-svaroga-2027-guide-cs-1.webp" alt="Průvodce zdarma, strana 1: bohové, svátky a mýtické pojmy" width="900" height="1273" loading="lazy">
+  </a>
+  <div class="guide-download-text">
+    <p class="guide-download-title">Průvodce zdarma v PDF</p>
+    <p>Dvě strany se všemi bohy, svátky a mýtickými pojmy z kalendáře. Vytiskněte si ho a mějte ho u kalendáře, nebo si ho uložte do mobilu.</p>
+    <a class="btn btn-primary" href="/assets/guide/kolo-svaroga-2027-guide-cs.pdf" download>Stáhnout průvodce zdarma (PDF)</a>
   </div>
-  <a class="btn btn-primary" href="/assets/guide/kolo-svaroga-2027-guide-cs.pdf" download>Stáhnout průvodce zdarma (PDF)</a>
 </div>
 
 ## Bohové

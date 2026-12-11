@@ -5,7 +5,7 @@ Links to this page in each language, or to that language's home page if there is
 {%- endcomment -%}
 {%- assign current = site.data.languages | where: "code", lang | first -%}
 <details class="language-menu">
-  <summary aria-label="{{ t.language_label }}: {{ current.name }}"><span class="language-menu-icon" aria-hidden="true">🌐</span> {{ current.name }}</summary>
+  <summary aria-label="{{ t.language_label }}: {{ current.name }}"><svg class="language-menu-icon" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><path fill="currentColor" d="M12.87 15.07l-2.54-2.51.03-.03A17.5 17.5 0 0 0 14.07 6H17V4h-7V2H8v2H1v2h11.17C11.5 7.92 10.44 9.75 9 11.35 8.07 10.32 7.3 9.19 6.69 8h-2c.73 1.63 1.73 3.17 2.98 4.56l-5.09 5.02L4 19l5-5 3.11 3.11.76-2.04zM18.5 10h-2L12 22h2l1.12-3h4.75L21 22h2l-4.5-12zm-2.62 7l1.62-4.33L19.12 17h-3.24z"/></svg><img class="flag" src="/assets/images/flags/{{ current.flag }}.png" alt="" width="20" height="14"><span class="language-menu-name">{{ current.name }}</span><span class="language-menu-code" aria-hidden="true">{{ current.code | upcase }}</span></summary>
   <ul class="language-list">
   {%- for language in site.data.languages %}
   {%- assign target = language.home -%}
@@ -18,7 +18,7 @@ Links to this page in each language, or to that language's home page if there is
     {%- if site[lang_collection] -%}{%- assign found = site[lang_collection] | where: "slug", page.slug | first -%}{%- endif -%}
     {%- if found -%}{%- assign target = found.url -%}{%- endif -%}
   {%- endif %}
-    <li><a href="{{ target }}" lang="{{ language.code }}" hreflang="{{ language.code }}"{% if language.code == lang %} aria-current="true"{% endif %}>{{ language.name }}</a></li>
+    <li><a href="{{ target }}" lang="{{ language.code }}" hreflang="{{ language.code }}"{% if language.code == lang %} aria-current="true"{% endif %}><img class="flag" src="/assets/images/flags/{{ language.flag }}.png" alt="" width="20" height="14" loading="lazy">{{ language.name }}</a></li>
   {%- endfor %}
   </ul>
 </details>

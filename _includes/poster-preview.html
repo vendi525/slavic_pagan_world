@@ -1,0 +1,14 @@
+{%- include i18n.html -%}
+{%- comment -%} The A2 poster: its own preview, price and Etsy button. Reads the format that has an image in _data/products.yml. {%- endcomment -%}
+{%- assign poster = include.product.formats | where_exp: "format", "format.image" | first -%}
+{%- if poster -%}
+<section class="section poster-preview">
+  <a class="art-card poster-art" href="{{ poster.etsy_url }}"><img src="{{ poster.image }}" alt="{{ poster.image_alt }}" width="1000" height="1414" loading="lazy"></a>
+  <div class="poster-text">
+    <h2>{{ t.poster_title }}</h2>
+    <p>{{ t.poster_text }}</p>
+    <p class="product-price">{{ t.formats[poster.label] | default: poster.label }}{% if poster.price != "" %} · {{ poster.price }}{% endif %}</p>
+    <a class="btn btn-primary" href="{{ poster.etsy_url }}">{{ t.formats[poster.button_label] | default: poster.button_label }}</a>
+  </div>
+</section>
+{%- endif -%}

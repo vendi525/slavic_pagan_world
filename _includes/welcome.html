@@ -1,0 +1,13 @@
+{%- include i18n.html -%}
+{%- comment -%} Small welcome at the top of the home page: who I am and where to go. Links come from the main menu (without Home). {%- endcomment -%}
+<section class="welcome" aria-labelledby="welcome-title">
+  <img class="welcome-photo" src="/assets/images/iza.webp" alt="" width="240" height="240">
+  <div class="welcome-text">
+    <h2 class="welcome-title" id="welcome-title">{{ t.welcome_title }}</h2>
+    <p>{{ t.welcome_text }}</p>
+    <ul class="welcome-links">
+      {% for item in site.data.navigation[lang] offset:1 %}<li><a href="{{ item.url }}">{{ item.label }}</a></li>
+      {% endfor %}
+    </ul>
+  </div>
+</section>

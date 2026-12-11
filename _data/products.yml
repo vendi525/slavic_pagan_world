@@ -26,4 +26,6 @@
       price: "$7.05"
       price_number: "7.05"
       button_label: Buy poster
+      image: /assets/images/calendar-2027/poster.webp   # preview in the shop (rendered from the Etsy A2 PDF)
+      image_alt: "The Kolo Svaroga 2027 A2 poster: all twelve months on one page, with the gods, holidays and symbols listed below"
       etsy_url: "https://izaofficial.etsy.com/listing/4614128905/slavic-pagan-calendar-2027-kolo-svaroga"

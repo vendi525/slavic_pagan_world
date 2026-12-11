@@ -1,0 +1,15 @@
+{%- include i18n.html -%}
+{%- comment -%} One article in a wiki list: picture on the left, title, date and summary on the right. The whole row is the link. {%- endcomment -%}
+{%- assign post = include.post -%}
+{%- assign topic_label = t.topics[post.topic] | default: post.topic -%}
+{%- capture search_text %}{{ post.heading }} {{ post.title }} {{ post.slug | replace: '-', ' ' }} {{ post.description }} {{ post.keywords }} {{ post.when }} {{ topic_label }} {{ post.topic }}{% endcapture -%}
+<li class="wiki-item" data-search="{{ search_text | strip_newlines | escape }}">
+  <a class="wiki-item-link" href="{{ post.url }}">
+    {%- if post.image %}<img class="wiki-item-image" src="{{ post.image | replace: '.jpg', '.webp' }}" alt="" width="1200" height="800" loading="lazy">{% else %}<span class="wiki-item-image wiki-item-image-empty" aria-hidden="true"></span>{% endif %}
+    <span class="wiki-item-text">
+      <span class="wiki-item-meta">{{ topic_label }}{% if post.when %} · {{ post.when }}{% endif %}</span>
+      <span class="wiki-item-title">{{ post.heading | default: post.title }}</span>
+      <span class="wiki-item-summary">{{ post.description }}</span>
+    </span>
+  </a>
+</li>

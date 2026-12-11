@@ -1,17 +1,23 @@
 ---
 layout: default
 ---
-{% include i18n.html %}<h1>{% if page.topic %}{% if t.wiki_topic_titles %}{{ t.wiki_topic_titles[page.topic] }}{% else %}{{ t.wiki_topic_title | replace: "%s", page.topic }}{% endif %}{% else %}{{ t.wiki_title }}{% endif %}</h1>
-<nav aria-label="{{ t.wiki_topics_label }}">
-  <ul class="topic-menu">
-    {% capture wiki_home %}{{ prefix }}/wiki/{% endcapture %}<li><a href="{{ wiki_home }}"{% if page.url == wiki_home %} aria-current="page"{% endif %}>{{ t.wiki_all }}</a></li>
-    {% for topic in site.data.wiki_topics[lang] %}
-    <li><a href="{{ topic.url }}"{% if page.url == topic.url %} aria-current="page"{% endif %}>{{ topic.label }}</a></li>
-    {% endfor %}
-  </ul>
-</nav>
+{% include i18n.html %}
+<header class="wiki-head">
+  <h1>{% if page.topic %}{% if t.wiki_topic_titles %}{{ t.wiki_topic_titles[page.topic] }}{% else %}{{ t.wiki_topic_title | replace: "%s", page.topic }}{% endif %}{% else %}{{ t.wiki_title }}{% endif %}</h1>
+  {% unless page.topic %}<p class="wiki-intro">{{ t.wiki_intro }}</p>{% endunless %}
+  {% include wiki-search.html %}
+  <nav aria-label="{{ t.wiki_topics_label }}">
+    <ul class="topic-menu">
+      {% capture wiki_home %}{{ prefix }}/wiki/{% endcapture %}<li><a href="{{ wiki_home }}"{% if page.url == wiki_home %} aria-current="page"{% endif %}>{{ t.wiki_all }} <span class="topic-count">{{ lang_posts.size }}</span></a></li>
+      {% for topic in site.data.wiki_topics[lang] %}{% assign topic_posts = lang_posts | where: "topic", topic.key %}
+      <li><a href="{{ topic.url }}"{% if page.url == topic.url %} aria-current="page"{% endif %}>{{ topic.label }} <span class="topic-count">{{ topic_posts.size }}</span></a></li>
+      {% endfor %}
+    </ul>
+  </nav>
+</header>
 {% if t.wiki_note %}<p class="wiki-note">{{ t.wiki_note }}</p>{% endif %}
-<div class="wiki-index">
+
+<div class="wiki-index" data-wiki-index>
 {% if page.topic %}
   {% include wiki-list.html topic=page.topic %}
 {% else %}
@@ -22,4 +28,13 @@ layout: default
   </section>
   {% endfor %}
 {% endif %}
+</div>
+
+{% comment %} Search results: every article in this language, filtered by site.js. {% endcomment %}
+<div class="wiki-results" data-wiki-results hidden>
+  <ul class="wiki-list">
+    {% assign all_posts = lang_posts | sort: "heading" %}{% for post in all_posts %}{% include wiki-item.html post=post %}
+    {% endfor %}
+  </ul>
+  <p class="wiki-no-results" data-wiki-empty role="status" hidden>{{ t.wiki_no_results }}</p>
 </div>

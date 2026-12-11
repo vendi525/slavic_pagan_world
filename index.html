@@ -3,6 +3,8 @@ ref: home # the same ref links the translations of this page
 layout: default
 ---
 {% assign calendar = site.data.products.first %}
+{% include welcome.html %}
+
 <section class="hero">
   {% include product-gallery.html product=calendar link=calendar.url picks=",0,3,5,9," eager=true %}
   <div class="hero-text">

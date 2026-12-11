@@ -8,6 +8,10 @@ layout: default
   {% capture ref %}<sup class="ref"><a href="#source-{{ i }}" aria-label="{{ t.source }} {{ i }}">{{ i }}</a></sup>{% endcapture %}
   {% assign body = body | replace: marker, ref %}
 {% endfor %}
+<div class="article-bar">
+  <a class="article-back" href="{{ prefix }}/wiki/">← {{ t.wiki_title }}</a>
+  {% include wiki-search.html id="article" %}
+</div>
 <article class="prose article">
   <p class="article-meta"><a href="{{ prefix }}/wiki/{{ page.topic | downcase }}/">{{ t.topics[page.topic] | default: page.topic }}</a> · {% include date.html date=page.date %}</p>
   <h1>{{ page.heading | default: page.title }}</h1>

@@ -1,0 +1,7 @@
+{%- include i18n.html -%}
+{%- comment -%} Wiki search. On wiki pages it filters as you type (site.js); elsewhere it sends ?q= to the wiki home, which shows the results. {%- endcomment -%}
+<form class="wiki-search" role="search" action="{{ prefix }}/wiki/" method="get" data-wiki-search>
+  <label class="visually-hidden" for="wiki-search-{{ include.id | default: 'main' }}">{{ t.wiki_search_label }}</label>
+  <svg class="wiki-search-icon" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" d="M10.5 18a7.5 7.5 0 1 1 0-15 7.5 7.5 0 0 1 0 15zm5.3-2.2L21 21"/></svg>
+  <input id="wiki-search-{{ include.id | default: 'main' }}" type="search" name="q" placeholder="{{ t.wiki_search_placeholder }}" autocomplete="off" enterkeyhint="search">
+</form>
