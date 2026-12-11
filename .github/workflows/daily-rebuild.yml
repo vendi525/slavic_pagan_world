@@ -26,7 +26,16 @@ jobs:
             git commit -m "Show the newest YouTube video"
             git push
           fi
+      - name: Ask Cloudflare Pages to rebuild
+        # The deploy hook URL is saved as the repo secret CLOUDFLARE_DEPLOY_HOOK.
+        # Skipped until that secret exists.
+        if: ${{ env.CF_HOOK != '' }}
+        run: curl -fsS -X POST "$CF_HOOK"
+        env:
+          CF_HOOK: ${{ secrets.CLOUDFLARE_DEPLOY_HOOK }}
       - name: Ask GitHub Pages to rebuild
+        # Remove this step once GitHub Pages is turned off.
+        continue-on-error: true
         run: gh api -X POST "repos/${{ github.repository }}/pages/builds"
         env:
           GH_TOKEN: ${{ github.token }}
