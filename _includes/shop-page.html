@@ -5,7 +5,7 @@ All texts come from _data/i18n.yml; prices and Etsy links from _data/products.ym
 {% include i18n.html %}
 {% assign calendar = site.data[t.products].first %}
 <section class="shop-hero">
-  {% include product-gallery.html product=calendar picks=",0,3,5,9," eager=true format_images=true %}
+  {% include product-gallery.html product=calendar picks=",0,3,5,9," eager=true %}
   <div class="shop-buy">
     <h1>{{ t.calendar_title }}</h1>
     <p class="hero-tagline">{{ t.calendar_tagline }}</p>

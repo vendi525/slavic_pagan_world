@@ -110,7 +110,10 @@ cs:
   latest_video: "Nejnovější video"
   latest_video_caption: "Nejnovější video (v angličtině):"
   follow_youtube: "Sledujte můj kanál o slovanském pomalém životě na YouTube"
-  shop_coming_soon: "<strong>Česká verze kalendáře brzy vyjde.</strong> Přihlaste se k newsletteru níže a dám vám vědět, až bude v prodeji."
+  shop_coming_soon: ""
+  format_items:
+    - "Nástěnný kalendář A4 na šířku, vytištěný a poslaný až k vám domů"
+    - "PDF ke stažení, k vytištění doma nebo v copy centru, A4 na šířku"
   inside_title: "Co v kalendáři najdete"
   inside_items:
     - "12 měsíců, každý se svým staročeským jménem"
@@ -123,7 +126,7 @@ cs:
   save_pinterest: Uložit na Pinterest
   read_next: Čtěte dál
   from_wiki: Ze Slovanské pohanské wiki
-  calendar_promo: Všechny staroslovanské svátky roku, s mýty a příběhy. Česká verze kalendáře brzy vyjde.
+  calendar_promo: Všechny staroslovanské svátky roku, s mýty a příběhy.
   calendar_promo_button: Prohlédnout kalendář
   find_me: Najdete mě také
   legal_label: Právní informace

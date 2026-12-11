@@ -217,6 +217,20 @@
     });
   });
 
+  // Phone menu: the three-line button opens and closes the main menu.
+  var menuButton = document.querySelector(".menu-toggle");
+  if (menuButton) {
+    var header = menuButton.closest(".site-header");
+    var setMenu = function (open) {
+      header.classList.toggle("menu-open", open);
+      menuButton.setAttribute("aria-expanded", open ? "true" : "false");
+    };
+    menuButton.addEventListener("click", function () { setMenu(!header.classList.contains("menu-open")); });
+    document.addEventListener("keydown", function (event) {
+      if (event.key === "Escape" && header.classList.contains("menu-open")) { setMenu(false); menuButton.focus(); }
+    });
+  }
+
   // Language menu: close it when clicking elsewhere or pressing Escape.
   document.querySelectorAll(".language-menu").forEach(function (menu) {
     document.addEventListener("click", function (event) {

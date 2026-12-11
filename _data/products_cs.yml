@@ -1,9 +1,8 @@
 # Czech shop. Same fields as products.yml.
-# The Czech calendar isn't on sale yet: no formats, so no buy buttons; the "tag" shows on the picture.
-# When it goes on sale, add formats (label, price, button_label, etsy_url) like in products.yml.
+# On sale on Etsy since Dec 2026 (printed and digital). Prices copied from Etsy on 2026-12-11, in EUR as Etsy shows them.
+# The line under each format name comes from format_items in _data/i18n.yml (cs), in the same order.
 - title: Kolo Svaroga 2027 – staroslovanský kalendář
   category: calendars
-  tag: Připravujeme
   image: /assets/images/calendar-2027-cs/cover.webp
   image_alt: Obálka kalendáře Kolo Svaroga 2027 s listovým věncem a houbami
   gallery: calendar_pages_cs
@@ -11,4 +10,14 @@
   button_label: Prohlédnout kalendář
   url: /cs/shop/
   price_currency: EUR
-  formats: []
+  formats:
+    - label: Tištěný kalendář
+      price: "36,99 €"
+      price_number: "36.99"
+      button_label: Koupit tištěný
+      etsy_url: "https://izaofficial.etsy.com/listing/4637967492/slovansky-kalenda-2027-nastnny-kalenda"
+    - label: Digitální PDF
+      price: "7,32 €"
+      price_number: "7.32"
+      button_label: Koupit digitální
+      etsy_url: "https://izaofficial.etsy.com/listing/4638143314/slovansky-kalenda-2027-k-tisku-pdf-ke"

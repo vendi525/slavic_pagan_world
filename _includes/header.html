@@ -1,12 +1,19 @@
 {%- include i18n.html -%}
+{%- comment -%} Phone: site name left; language and a menu button (three lines) right; the menu opens below.
+Desktop: name, menu, language in one row. The button only appears once site.js runs, so the menu works without JavaScript. {%- endcomment -%}
 <header class="site-header">
   <a class="site-name" href="{{ prefix }}/">{{ site.title }}</a>
-  <nav aria-label="{{ t.menu_label }}">
+  <nav class="site-nav" id="site-nav" aria-label="{{ t.menu_label }}">
     <ul class="site-menu">
       {% for item in site.data.navigation[lang] %}
       <li><a href="{{ item.url }}"{% if page.url == item.url %} aria-current="page"{% endif %}>{{ item.label }}</a></li>
       {% endfor %}
     </ul>
   </nav>
-  {% include language-switcher.html %}
+  <div class="header-actions">
+    {% include language-switcher.html %}
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="{{ t.menu_label }}">
+      <svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true" focusable="false"><path class="menu-icon-open" d="M3 6h18M3 12h18M3 18h18"/><path class="menu-icon-close" d="M6 6l12 12M18 6L6 18"/></svg>
+    </button>
+  </div>
 </header>

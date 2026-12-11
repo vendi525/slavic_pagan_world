@@ -1,4 +1,4 @@
-{% assign calendar = site.data.products.first %}
+{% include i18n.html %}{% assign calendar = site.data[t.products].first %}
 {% assign priced = calendar.formats | where_exp: "f", "f.price_number != ''" | where_exp: "f", "f.etsy_url != '#'" %}
 <script type="application/ld+json">
 {
