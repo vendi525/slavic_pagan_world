@@ -94,8 +94,8 @@ cs:
   email_example_title: Ukázka e-mailu (v angličtině)
   newsletter_consent: Posílejte mi jednou měsíčně nadcházející slovanské svátky a jednou týdně krátký starý příběh (v angličtině). Odhlásit se mohu kdykoli odkazem v každém e-mailu.
 
-# Languages added Dec 11, 2026. Pages, menus and shop are translated; articles and the guide
-# are still English (wiki_note says so), and the shop sells the English calendar (english_edition).
+# Languages added Dec 11, 2026. Pages, menus, shop and articles (_<code>_posts/) are translated; the guide
+# is still English (no Guide in their menus), and the shop sells the English calendar (english_edition).
 # privacy_url: these languages link to the English privacy page until it is translated.
 pl:
   prefix: /pl
@@ -119,7 +119,6 @@ pl:
   wiki_all: "Wszystko"
   wiki_topics_label: "Tematy wiki"
   wiki_empty: "Nowe artykuły już wkrótce."
-  wiki_note: "Artykuły są na razie po angielsku. Polskie tłumaczenia są w przygotowaniu."
   sources: "Źródła"
   source: "Źródło"
   save_pinterest: "Zapisz na Pintereście"
@@ -195,7 +194,6 @@ sk:
   wiki_all: "Všetko"
   wiki_topics_label: "Témy wiki"
   wiki_empty: "Nové články čoskoro pribudnú."
-  wiki_note: "Články sú zatiaľ v angličtine. Slovenské preklady pripravujem."
   sources: "Pramene"
   source: "Prameň"
   save_pinterest: "Uložiť na Pinterest"
@@ -271,7 +269,6 @@ bs:
   wiki_all: "Sve"
   wiki_topics_label: "Teme wikija"
   wiki_empty: "Novi članci uskoro."
-  wiki_note: "Članci su zasad na engleskom. Bosanski prijevodi su u pripremi."
   sources: "Izvori"
   source: "Izvor"
   save_pinterest: "Sačuvaj na Pinterestu"
@@ -347,7 +344,6 @@ hr:
   wiki_all: "Sve"
   wiki_topics_label: "Teme wikija"
   wiki_empty: "Novi članci uskoro."
-  wiki_note: "Članci su zasad na engleskom. Hrvatski prijevodi su u pripremi."
   sources: "Izvori"
   source: "Izvor"
   save_pinterest: "Spremi na Pinterest"
@@ -423,7 +419,6 @@ sl:
   wiki_all: "Vse"
   wiki_topics_label: "Teme wikija"
   wiki_empty: "Novi članki prihajajo kmalu."
-  wiki_note: "Članki so zaenkrat v angleščini. Slovenski prevodi so v pripravi."
   sources: "Viri"
   source: "Vir"
   save_pinterest: "Shrani na Pinterest"
@@ -499,7 +494,6 @@ bg:
   wiki_all: "Всички"
   wiki_topics_label: "Теми в уикито"
   wiki_empty: "Скоро нови статии."
-  wiki_note: "Статиите засега са на английски. Подготвям преводи на български."
   sources: "Източници"
   source: "Източник"
   save_pinterest: "Запази в Pinterest"
@@ -575,7 +569,6 @@ mk:
   wiki_all: "Сè"
   wiki_topics_label: "Теми на викито"
   wiki_empty: "Наскоро нови статии."
-  wiki_note: "Статиите засега се на англиски. Македонските преводи се подготвуваат."
   sources: "Извори"
   source: "Извор"
   save_pinterest: "Зачувај на Pinterest"
@@ -651,7 +644,6 @@ sr:
   wiki_all: "Све"
   wiki_topics_label: "Теме викија"
   wiki_empty: "Нови чланци ускоро."
-  wiki_note: "Чланци су засад на енглеском. Српски преводи су у припреми."
   sources: "Извори"
   source: "Извор"
   save_pinterest: "Сачувај на Пинтересту"
@@ -727,7 +719,6 @@ be:
   wiki_all: "Усё"
   wiki_topics_label: "Тэмы вікі"
   wiki_empty: "Новыя артыкулы хутка."
-  wiki_note: "Артыкулы пакуль па-англійску. Беларускія пераклады рыхтуюцца."
   sources: "Крыніцы"
   source: "Крыніца"
   save_pinterest: "Захаваць у Pinterest"
@@ -803,7 +794,6 @@ ru:
   wiki_all: "Все"
   wiki_topics_label: "Темы вики"
   wiki_empty: "Новые статьи скоро появятся."
-  wiki_note: "Статьи пока на английском. Переводы на русский готовятся."
   sources: "Источники"
   source: "Источник"
   save_pinterest: "Сохранить в Pinterest"
@@ -879,7 +869,6 @@ uk:
   wiki_all: "Усе"
   wiki_topics_label: "Теми вікі"
   wiki_empty: "Нові статті незабаром."
-  wiki_note: "Статті поки що англійською. Українські переклади готуються."
   sources: "Джерела"
   source: "Джерело"
   save_pinterest: "Зберегти в Pinterest"

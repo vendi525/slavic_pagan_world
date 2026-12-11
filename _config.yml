@@ -26,6 +26,40 @@ collections:
   cs_posts:
     output: true
     permalink: /cs/wiki/:title/
+  # Other languages: _<code>_posts/, same file names and slugs as _posts/.
+  pl_posts:
+    output: true
+    permalink: /pl/wiki/:title/
+  sk_posts:
+    output: true
+    permalink: /sk/wiki/:title/
+  bs_posts:
+    output: true
+    permalink: /bs/wiki/:title/
+  hr_posts:
+    output: true
+    permalink: /hr/wiki/:title/
+  sl_posts:
+    output: true
+    permalink: /sl/wiki/:title/
+  bg_posts:
+    output: true
+    permalink: /bg/wiki/:title/
+  mk_posts:
+    output: true
+    permalink: /mk/wiki/:title/
+  sr_posts:
+    output: true
+    permalink: /sr/wiki/:title/
+  be_posts:
+    output: true
+    permalink: /be/wiki/:title/
+  ru_posts:
+    output: true
+    permalink: /ru/wiki/:title/
+  uk_posts:
+    output: true
+    permalink: /uk/wiki/:title/
 defaults:
   - scope:
       path: ""
@@ -109,5 +143,105 @@ defaults:
   - scope:
       path: uk
     values:
+      lang: uk
+      locale: uk_UA
+  # Articles in the other languages
+  - scope:
+      path: ""
+      type: pl_posts
+    values:
+      layout: post
+      author: Iza
+      footer_signup: false
+      lang: pl
+      locale: pl_PL
+  - scope:
+      path: ""
+      type: sk_posts
+    values:
+      layout: post
+      author: Iza
+      footer_signup: false
+      lang: sk
+      locale: sk_SK
+  - scope:
+      path: ""
+      type: bs_posts
+    values:
+      layout: post
+      author: Iza
+      footer_signup: false
+      lang: bs
+      locale: bs_BA
+  - scope:
+      path: ""
+      type: hr_posts
+    values:
+      layout: post
+      author: Iza
+      footer_signup: false
+      lang: hr
+      locale: hr_HR
+  - scope:
+      path: ""
+      type: sl_posts
+    values:
+      layout: post
+      author: Iza
+      footer_signup: false
+      lang: sl
+      locale: sl_SI
+  - scope:
+      path: ""
+      type: bg_posts
+    values:
+      layout: post
+      author: Iza
+      footer_signup: false
+      lang: bg
+      locale: bg_BG
+  - scope:
+      path: ""
+      type: mk_posts
+    values:
+      layout: post
+      author: Iza
+      footer_signup: false
+      lang: mk
+      locale: mk_MK
+  - scope:
+      path: ""
+      type: sr_posts
+    values:
+      layout: post
+      author: Iza
+      footer_signup: false
+      lang: sr
+      locale: sr_RS
+  - scope:
+      path: ""
+      type: be_posts
+    values:
+      layout: post
+      author: Iza
+      footer_signup: false
+      lang: be
+      locale: be_BY
+  - scope:
+      path: ""
+      type: ru_posts
+    values:
+      layout: post
+      author: Iza
+      footer_signup: false
+      lang: ru
+      locale: ru_RU
+  - scope:
+      path: ""
+      type: uk_posts
+    values:
+      layout: post
+      author: Iza
+      footer_signup: false
       lang: uk
       locale: uk_UA

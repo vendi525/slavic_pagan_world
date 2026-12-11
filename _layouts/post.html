@@ -58,9 +58,9 @@ layout: default
 <section class="section buy-again calendar-promo">
   <img src="{{ calendar.image }}" alt="{{ calendar.image_alt }}" loading="lazy">
   <div>
-    <h2>{{ calendar.title }}</h2>
+    <h2>{{ t.calendar_title | default: calendar.title }}</h2>
     <p>{{ t.calendar_promo }}</p>
-    <a class="btn btn-primary" href="{{ calendar.url }}">{{ t.calendar_promo_button }}</a>
+    <a class="btn btn-primary" href="{{ prefix }}/shop/">{{ t.calendar_promo_button }}</a>
   </div>
 </section>
 <div class="section">{% include newsletter-box.html %}</div>
