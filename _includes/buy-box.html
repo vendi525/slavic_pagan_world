@@ -1,15 +1,20 @@
 {%- include i18n.html -%}
 {% assign product = include.product %}
-{% comment %} One row per format (printed, digital, poster): name, what it is, price and its own Etsy button.
+{% comment %} One row per format (printed, digital, poster): picture, name, what it is, price and its own Etsy button.
+Pressing a row (not its button) shows that format's picture large in the gallery beside it (site.js); the poster has its own picture.
 Labels are translated through "formats" in _data/i18n.yml; the short line under each name is format_items, in the same order. {% endcomment %}
 {% if product.formats.size > 0 %}
 <ul class="buy-list">
   {% for format in product.formats %}
-  <li class="buy-row">
-    <div class="buy-row-text">
-      <p class="buy-option-name">{{ t.formats[format.label] | default: format.label }}</p>
-      {% if t.format_items[forloop.index0] %}<p class="buy-row-detail">{{ t.format_items[forloop.index0] }}</p>{% endif %}
-    </div>
+  {% assign preview = format.image | default: product.image %}{% assign preview_alt = format.image_alt | default: product.image_alt %}
+  <li class="buy-row{% if forloop.first %} is-selected{% endif %}">
+    <button class="buy-row-text" type="button" data-preview="{{ preview }}" data-preview-alt="{{ preview_alt | escape }}">
+      <img class="buy-row-thumb" src="{{ preview | replace: '.webp', '-thumb.webp' }}" alt="" width="60" height="60" loading="lazy">
+      <span>
+        <span class="buy-option-name">{{ t.formats[format.label] | default: format.label }}</span>
+        {% if t.format_items[forloop.index0] %}<span class="buy-row-detail">{{ t.format_items[forloop.index0] }}</span>{% endif %}
+      </span>
+    </button>
     {% if format.price != "" %}<p class="buy-row-price">{{ format.price }}</p>{% endif %}
     <a class="btn {% if forloop.first %}btn-primary{% else %}btn-secondary{% endif %}" href="{{ format.etsy_url }}">{{ t.formats[format.button_label] | default: format.button_label }}</a>
   </li>

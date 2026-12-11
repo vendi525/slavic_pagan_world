@@ -1,7 +1,7 @@
 {% comment %}
 One cell holding a product's main image and its example pages.
 Pressing a small image shows it large. Without JavaScript it opens the image.
-Optional: picks=",0,3,5," shows only those pages. link="/shop/" links the large image.
+Optional: picks=",0,3,5," shows only those pages. format_images=true adds pictures of formats that have one (the poster). link="/shop/" links the large image.
 {% endcomment %}
 {% assign product = include.product %}
 {% assign pages = site.data[product.gallery] %}
@@ -20,6 +20,9 @@ Optional: picks=",0,3,5," shows only those pages. link="/shop/" links the large 
     <li><a href="{{ month.image }}"{% if main_src == month.image %} aria-current="true"{% endif %}><img src="{{ month.image | replace: '.webp', '-thumb.webp' }}" alt="{{ month.alt }}" loading="lazy"></a></li>
     {% endif %}
     {% endfor %}
+    {% if include.format_images %}{% for format in product.formats %}{% if format.image %}
+    <li><a href="{{ format.image }}"><img src="{{ format.image | replace: '.webp', '-thumb.webp' }}" alt="{{ format.image_alt }}" loading="lazy"></a></li>
+    {% endif %}{% endfor %}{% endif %}
   </ul>
   {% endif %}
 </div>

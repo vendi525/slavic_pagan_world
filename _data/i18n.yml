@@ -29,6 +29,11 @@ en:
   poster_text: "All twelve months of Kolo Svaroga 2027 on one A2 page, with the gods, holidays and mythic words below. A digital PDF to print at home or at a print shop."
   shop_months: "Every month of 2027"
   shop_choose: "Choose a format"
+  home_intro: "🍄 Embrace the mystical pagan traditions of our ancestors and tune your life to the rhythm of nature. 🦉"
+  latest_video: "Latest video"
+  latest_video_caption: "Latest video:"
+  follow_youtube: "Follow my Slavic slow living channel on YouTube"
+  shop_coming_soon: ""
   calendar_title: "Slavic Pagan Calendar 2027"
   calendar_tagline: "With myths and stories!"
   english_edition: ""
@@ -98,6 +103,21 @@ cs:
   poster_text: "Všech dvanáct měsíců Kola Svaroga 2027 na jedné straně A2, pod nimi bohové, svátky a mýtické pojmy. Digitální PDF k vytištění doma nebo v tiskárně."
   shop_months: "Všechny měsíce roku 2027"
   shop_choose: "Vyberte formát"
+  calendar_title: "Kolo Svaroga 2027 – staroslovanský kalendář"
+  calendar_tagline: "S mýty a příběhy!"
+  english_edition: ""
+  home_intro: "🍄 Objevte mystické pohanské zvyky našich předků a nalaďte svůj život na rytmus přírody. 🦉"
+  latest_video: "Nejnovější video"
+  latest_video_caption: "Nejnovější video (v angličtině):"
+  follow_youtube: "Sledujte můj kanál o slovanském pomalém životě na YouTube"
+  shop_coming_soon: "<strong>Česká verze kalendáře brzy vyjde.</strong> Přihlaste se k newsletteru níže a dám vám vědět, až bude v prodeji."
+  inside_title: "Co v kalendáři najdete"
+  inside_items:
+    - "12 měsíců, každý se svým staročeským jménem"
+    - "České lidové svátky a slunovraty roku 2027, vyznačené ve dnech"
+    - "Krátký mýtus ke každému měsíci"
+    - "Průvodce bohy, svátky a mýtickými pojmy, online přes QR kód na obálce"
+  inside_text: "Kolo Svaroga znamená Svarogovo kolo, otáčení staroslovanského roku. Každý měsíc má vlastní ilustraci a příběh o bozích a duších daného období. Pohyblivé svátky, jako je masopust nebo Velikonoce, jsou spočítané na rok 2027."
   sources: Prameny
   source: Pramen
   save_pinterest: Uložit na Pinterest

@@ -1,21 +1,21 @@
 {%- comment -%}
-The shop, for every language that sells the English calendar (all but cs).
+The shop, shared by every language. Czech has no formats yet, so it shows shop_coming_soon instead of the buy list.
 All texts come from _data/i18n.yml; prices and Etsy links from _data/products.yml. Used by /shop/ and <code>/shop/.
 {%- endcomment -%}
 {% include i18n.html %}
 {% assign calendar = site.data[t.products].first %}
 <section class="shop-hero">
-  {% include product-gallery.html product=calendar picks=",0,3,5,9," eager=true %}
+  {% include product-gallery.html product=calendar picks=",0,3,5,9," eager=true format_images=true %}
   <div class="shop-buy">
     <h1>{{ t.calendar_title }}</h1>
     <p class="hero-tagline">{{ t.calendar_tagline }}</p>
     {% if t.english_edition != "" %}<p class="shop-edition-note">{{ t.english_edition }}</p>{% endif %}
+    {% if calendar.formats.size > 0 %}
     <h2 class="shop-choose">{{ t.shop_choose }}</h2>
     {% include buy-box.html product=calendar %}
+    {% elsif t.shop_coming_soon != "" %}<p class="shop-coming-soon">{{ t.shop_coming_soon }}</p>{% endif %}
   </div>
 </section>
-
-{% include shop-months.html product=calendar %}
 
 <section class="section shop-about">
   <h2>{{ t.inside_title }}</h2>

@@ -197,6 +197,26 @@
     });
   }
 
+  // Shop: pressing a format row shows its picture (cover, or the poster) large in the gallery.
+  document.querySelectorAll(".shop-hero").forEach(function (shop) {
+    var main = shop.querySelector(".gallery-main");
+    if (!main) return;
+    shop.querySelectorAll(".buy-row-text").forEach(function (row) {
+      row.addEventListener("click", function () {
+        main.src = row.dataset.preview;
+        main.alt = row.dataset.previewAlt;
+        shop.querySelectorAll(".buy-row").forEach(function (other) { other.classList.remove("is-selected"); });
+        row.closest(".buy-row").classList.add("is-selected");
+        shop.querySelectorAll(".gallery-thumbs a").forEach(function (thumb) {
+          if (thumb.getAttribute("href") === row.dataset.preview) thumb.setAttribute("aria-current", "true");
+          else thumb.removeAttribute("aria-current");
+        });
+        var top = main.getBoundingClientRect().top;
+        if (top < 0 || top > window.innerHeight * 0.6) main.scrollIntoView({ behavior: "smooth", block: "center" });
+      });
+    });
+  });
+
   // Language menu: close it when clicking elsewhere or pressing Escape.
   document.querySelectorAll(".language-menu").forEach(function (menu) {
     document.addEventListener("click", function (event) {
