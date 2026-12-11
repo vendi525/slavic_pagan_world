@@ -11,6 +11,8 @@ redirect_from:
 
 Průvodce ke kalendáři **Kolo Svaroga 2027 – staroslovanský kalendář**.
 
+<p class="guide-download"><a class="btn btn-download" href="/assets/guide/kolo-svaroga-2027-guide-cs.pdf" download>Stáhnout průvodce zdarma (PDF)</a></p>
+
 ## Bohové
 
 - **Lada:** Bohyně krásy a plodnosti, která vystupuje jako Velká matka.

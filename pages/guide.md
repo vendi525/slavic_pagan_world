@@ -8,6 +8,8 @@ permalink: /guide/
 
 The guide to the **Kolo Svaroga 2027 Slavic pagan calendar**: who the Slavic gods are, what each pagan holiday celebrates, and what the mythic words in the monthly stories mean.
 
+<p class="guide-download"><a class="btn btn-download" href="/assets/guide/kolo-svaroga-2027-guide-en.pdf" download>Download the free guide (PDF)</a></p>
+
 ## Deities
 
 - **Lada:** The Goddess of beauty and fertility who acts as the Great Mother.
