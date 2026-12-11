@@ -10,6 +10,7 @@ layout: default
     {% endfor %}
   </ul>
 </nav>
+{% if t.wiki_note %}<p class="wiki-note">{{ t.wiki_note }}</p>{% endif %}
 <div class="wiki-index">
 {% if page.topic %}
   {% include wiki-list.html topic=page.topic %}

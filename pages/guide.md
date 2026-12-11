@@ -56,4 +56,4 @@ The guide to the **Kolo Svaroga 2027 Slavic pagan calendar**: who the Slavic god
 - **Keeper of the Keys:** A title for the Cuckoo bird, the messenger who flies between our world and the Vyriy.
 - **The Winter Sun:** The pale, heatless light forged by Svarog to guide the world through the dark months.
 
-[See the Kolo Svaroga 2027 calendar](/calendar/)
+[See the Kolo Svaroga 2027 calendar](/shop/)

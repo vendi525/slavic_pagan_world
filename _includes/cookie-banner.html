@@ -1,6 +1,6 @@
 {%- include i18n.html -%}
 <div id="cookie-banner" class="cookie-banner" role="region" aria-label="{{ t.cookie_label }}" hidden>
-  <p>{{ t.cookie_question }} <a href="{{ prefix }}/privacy/">{{ t.privacy }}</a></p>
+  <p>{{ t.cookie_question }} <a href="{% if t.privacy_url %}{{ t.privacy_url }}{% else %}{{ prefix }}/privacy/{% endif %}">{{ t.privacy }}</a></p>
   <div class="cookie-buttons">
     <button class="btn btn-primary" id="accept-cookies" type="button">{{ t.cookie_yes }}</button>
     <button class="btn btn-secondary" id="reject-cookies" type="button">{{ t.cookie_no }}</button>

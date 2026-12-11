@@ -1,8 +1,41 @@
-# Languages of the site, in the order of the language switcher.
-# home: the language's home page. name: shown in the switcher, in its own language.
+# Languages of the site, in the order of the language menu (English, then West, South and East Slavic).
+# home: the language's home page. name: shown in the menu, in its own language.
 - code: en
   name: English
   home: /
 - code: cs
   name: Čeština
   home: /cs/
+- code: pl
+  name: Polski
+  home: /pl/
+- code: sk
+  name: Slovenčina
+  home: /sk/
+- code: bs
+  name: Bosanski
+  home: /bs/
+- code: hr
+  name: Hrvatski
+  home: /hr/
+- code: sl
+  name: Slovenščina
+  home: /sl/
+- code: bg
+  name: Български
+  home: /bg/
+- code: mk
+  name: Македонски
+  home: /mk/
+- code: sr
+  name: Српски
+  home: /sr/
+- code: be
+  name: Беларуская
+  home: /be/
+- code: ru
+  name: Русский
+  home: /ru/
+- code: uk
+  name: Українська
+  home: /uk/

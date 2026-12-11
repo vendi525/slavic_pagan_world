@@ -167,4 +167,17 @@
       video.classList.add("video-playing");
     });
   });
+
+  // Language menu: close it when clicking elsewhere or pressing Escape.
+  document.querySelectorAll(".language-menu").forEach(function (menu) {
+    document.addEventListener("click", function (event) {
+      if (menu.open && !menu.contains(event.target)) menu.open = false;
+    });
+    menu.addEventListener("keydown", function (event) {
+      if (event.key === "Escape" && menu.open) {
+        menu.open = false;
+        menu.querySelector("summary").focus();
+      }
+    });
+  });
 })();

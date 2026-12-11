@@ -16,3 +16,80 @@ cs:
   - key: Gods
     label: Bohové
     url: /cs/wiki/gods/
+pl:
+  - key: Holidays
+    label: "Święta"
+    url: /pl/wiki/holidays/
+  - key: Gods
+    label: "Bogowie"
+    url: /pl/wiki/gods/
+sk:
+  - key: Holidays
+    label: "Sviatky"
+    url: /sk/wiki/holidays/
+  - key: Gods
+    label: "Bohovia"
+    url: /sk/wiki/gods/
+bs:
+  - key: Holidays
+    label: "Praznici"
+    url: /bs/wiki/holidays/
+  - key: Gods
+    label: "Bogovi"
+    url: /bs/wiki/gods/
+hr:
+  - key: Holidays
+    label: "Blagdani"
+    url: /hr/wiki/holidays/
+  - key: Gods
+    label: "Bogovi"
+    url: /hr/wiki/gods/
+sl:
+  - key: Holidays
+    label: "Prazniki"
+    url: /sl/wiki/holidays/
+  - key: Gods
+    label: "Bogovi"
+    url: /sl/wiki/gods/
+bg:
+  - key: Holidays
+    label: "Празници"
+    url: /bg/wiki/holidays/
+  - key: Gods
+    label: "Богове"
+    url: /bg/wiki/gods/
+mk:
+  - key: Holidays
+    label: "Празници"
+    url: /mk/wiki/holidays/
+  - key: Gods
+    label: "Богови"
+    url: /mk/wiki/gods/
+sr:
+  - key: Holidays
+    label: "Празници"
+    url: /sr/wiki/holidays/
+  - key: Gods
+    label: "Богови"
+    url: /sr/wiki/gods/
+be:
+  - key: Holidays
+    label: "Святы"
+    url: /be/wiki/holidays/
+  - key: Gods
+    label: "Багі"
+    url: /be/wiki/gods/
+ru:
+  - key: Holidays
+    label: "Праздники"
+    url: /ru/wiki/holidays/
+  - key: Gods
+    label: "Боги"
+    url: /ru/wiki/gods/
+uk:
+  - key: Holidays
+    label: "Свята"
+    url: /uk/wiki/holidays/
+  - key: Gods
+    label: "Боги"
+    url: /uk/wiki/gods/

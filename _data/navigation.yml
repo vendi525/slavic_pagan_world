@@ -1,9 +1,8 @@
 # The main menu, per language.
+# Languages without their own guide yet (everything but en and cs) leave Guide out; add it when the guide is translated.
 en:
   - label: Home
     url: /
-  - label: Calendar
-    url: /calendar/
   - label: Guide
     url: /guide/
   - label: Shop
@@ -15,8 +14,6 @@ en:
 cs:
   - label: Domů
     url: /cs/
-  - label: Kalendář
-    url: /cs/calendar/
   - label: Průvodce
     url: /cs/guide/
   - label: Obchod
@@ -25,3 +22,102 @@ cs:
     url: /cs/wiki/
   - label: Newsletter
     url: /cs/newsletter/
+pl:
+  - label: "Strona główna"
+    url: /pl/
+  - label: "Sklep"
+    url: /pl/shop/
+  - label: "Słowiańska pogańska wiki"
+    url: /pl/wiki/
+  - label: "Newsletter"
+    url: /pl/newsletter/
+sk:
+  - label: "Domov"
+    url: /sk/
+  - label: "Obchod"
+    url: /sk/shop/
+  - label: "Slovanská pohanská wiki"
+    url: /sk/wiki/
+  - label: "Newsletter"
+    url: /sk/newsletter/
+bs:
+  - label: "Početna"
+    url: /bs/
+  - label: "Prodavnica"
+    url: /bs/shop/
+  - label: "Slavenski paganski wiki"
+    url: /bs/wiki/
+  - label: "Newsletter"
+    url: /bs/newsletter/
+hr:
+  - label: "Početna"
+    url: /hr/
+  - label: "Trgovina"
+    url: /hr/shop/
+  - label: "Slavenski poganski wiki"
+    url: /hr/wiki/
+  - label: "Newsletter"
+    url: /hr/newsletter/
+sl:
+  - label: "Domov"
+    url: /sl/
+  - label: "Trgovina"
+    url: /sl/shop/
+  - label: "Slovanski poganski wiki"
+    url: /sl/wiki/
+  - label: "E-novice"
+    url: /sl/newsletter/
+bg:
+  - label: "Начало"
+    url: /bg/
+  - label: "Магазин"
+    url: /bg/shop/
+  - label: "Славянско езическо уики"
+    url: /bg/wiki/
+  - label: "Бюлетин"
+    url: /bg/newsletter/
+mk:
+  - label: "Почетна"
+    url: /mk/
+  - label: "Продавница"
+    url: /mk/shop/
+  - label: "Словенско паганско вики"
+    url: /mk/wiki/
+  - label: "Билтен"
+    url: /mk/newsletter/
+sr:
+  - label: "Почетна"
+    url: /sr/
+  - label: "Продавница"
+    url: /sr/shop/
+  - label: "Словенски пагански вики"
+    url: /sr/wiki/
+  - label: "Билтен"
+    url: /sr/newsletter/
+be:
+  - label: "Галоўная"
+    url: /be/
+  - label: "Крама"
+    url: /be/shop/
+  - label: "Славянская паганская вікі"
+    url: /be/wiki/
+  - label: "Рассылка"
+    url: /be/newsletter/
+ru:
+  - label: "Главная"
+    url: /ru/
+  - label: "Магазин"
+    url: /ru/shop/
+  - label: "Славянская языческая вики"
+    url: /ru/wiki/
+  - label: "Рассылка"
+    url: /ru/newsletter/
+uk:
+  - label: "Головна"
+    url: /uk/
+  - label: "Крамниця"
+    url: /uk/shop/
+  - label: "Слов’янська язичницька вікі"
+    url: /uk/wiki/
+  - label: "Розсилка"
+    url: /uk/newsletter/

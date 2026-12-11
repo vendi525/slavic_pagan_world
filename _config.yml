@@ -55,3 +55,59 @@ defaults:
       footer_signup: false
       lang: cs
       locale: cs_CZ
+  # Other languages (added Dec 11, 2026): every page in <code>/
+  - scope:
+      path: pl
+    values:
+      lang: pl
+      locale: pl_PL
+  - scope:
+      path: sk
+    values:
+      lang: sk
+      locale: sk_SK
+  - scope:
+      path: bs
+    values:
+      lang: bs
+      locale: bs_BA
+  - scope:
+      path: hr
+    values:
+      lang: hr
+      locale: hr_HR
+  - scope:
+      path: sl
+    values:
+      lang: sl
+      locale: sl_SI
+  - scope:
+      path: bg
+    values:
+      lang: bg
+      locale: bg_BG
+  - scope:
+      path: mk
+    values:
+      lang: mk
+      locale: mk_MK
+  - scope:
+      path: sr
+    values:
+      lang: sr
+      locale: sr_RS
+  - scope:
+      path: be
+    values:
+      lang: be
+      locale: be_BY
+  - scope:
+      path: ru
+    values:
+      lang: ru
+      locale: ru_RU
+  - scope:
+      path: uk
+    values:
+      lang: uk
+      locale: uk_UA

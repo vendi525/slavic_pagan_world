@@ -7,7 +7,7 @@
   gallery: calendar_pages  # example pages shown in the same cell (a file in _data), optional
   description: "The old Slavic year: 12 months of holidays, myths and stories."
   button_label: See the calendar   # button on the home page and in the shop
-  url: /calendar/          # the product's own page
+  url: /shop/              # the product's own page (the shop shows the calendar in full)
   price_currency: USD   # Etsy listing prices are in USD
   # Prices copied from Etsy on 2026-11-10. Update them here if Etsy prices change.
   # Leave price empty to hide it. Each format gets its own price and its own Etsy button on the product page.

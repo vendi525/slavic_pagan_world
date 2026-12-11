@@ -12,5 +12,38 @@ legal:
   cs:
     - label: Ochrana soukromí
       url: /cs/privacy/
+  pl:
+    - label: "Prywatność (EN)"
+      url: /privacy/
+  sk:
+    - label: "Ochrana súkromia (EN)"
+      url: /privacy/
+  bs:
+    - label: "Privatnost (EN)"
+      url: /privacy/
+  hr:
+    - label: "Privatnost (EN)"
+      url: /privacy/
+  sl:
+    - label: "Zasebnost (EN)"
+      url: /privacy/
+  bg:
+    - label: "Поверителност (EN)"
+      url: /privacy/
+  mk:
+    - label: "Приватност (EN)"
+      url: /privacy/
+  sr:
+    - label: "Приватност (EN)"
+      url: /privacy/
+  be:
+    - label: "Прыватнасць (EN)"
+      url: /privacy/
+  ru:
+    - label: "Конфиденциальность (EN)"
+      url: /privacy/
+  uk:
+    - label: "Конфіденційність (EN)"
+      url: /privacy/
 # The home page plays the newest full video from this list (long videos only, no Shorts), so it updates by itself.
 youtube_videos: UULFFQIPSgAB4ixVkAamAupKyQ

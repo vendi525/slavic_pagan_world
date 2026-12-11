@@ -59,4 +59,4 @@ Průvodce ke kalendáři **Kolo Svaroga 2027 – staroslovanský kalendář**.
 - **Strážkyně klíčů:** Přízvisko kukačky, poselkyně, která létá mezi naším světem a Irijem.
 - **Zimní slunce:** Bledé, nehřejivé světlo, které ukoval Svarog, aby provázelo svět temnými měsíci.
 
-[Prohlédnout kalendář Kolo Svaroga 2027](/cs/calendar/)
+[Prohlédnout kalendář Kolo Svaroga 2027](/cs/shop/)

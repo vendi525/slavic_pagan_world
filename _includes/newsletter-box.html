@@ -19,7 +19,7 @@
     </label>
     <label class="newsletter-consent">
       <input type="checkbox" name="consent" value="yes" required>
-      <span>{{ t.newsletter_consent }} <a href="{{ prefix }}/privacy/">{{ t.privacy }}</a></span>
+      <span>{{ t.newsletter_consent }} <a href="{% if t.privacy_url %}{{ t.privacy_url }}{% else %}{{ prefix }}/privacy/{% endif %}">{{ t.privacy }}</a></span>
     </label>
     <p class="newsletter-status" role="status"></p>
   </form>

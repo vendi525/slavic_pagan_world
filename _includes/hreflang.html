@@ -2,15 +2,20 @@
 {%- comment -%}
 Links each page to its translations, for search engines.
 Pages: give the same "ref:" to every language version (e.g. ref: guide).
-Articles: matched by slug across _posts/ and _cs_posts/.
+Articles: matched by slug across _posts/ and each language's _<code>_posts/.
 {%- endcomment -%}
 {%- assign alts = nil -%}
 {%- if page.ref -%}
   {%- assign alts = site.pages | where: "ref", page.ref -%}
-{%- elsif page.collection == "posts" or page.collection == "cs_posts" -%}
-  {%- assign en_alt = site.posts | where: "slug", page.slug -%}
-  {%- assign cs_alt = site.cs_posts | where: "slug", page.slug -%}
-  {%- assign alts = en_alt | concat: cs_alt -%}
+{%- elsif page.collection == "posts" or page.collection contains "_posts" -%}
+  {%- assign alts = site.posts | where: "slug", page.slug -%}
+  {%- for language in site.data.languages -%}
+    {%- assign lang_collection = language.code | append: "_posts" -%}
+    {%- if site[lang_collection] -%}
+      {%- assign more = site[lang_collection] | where: "slug", page.slug -%}
+      {%- assign alts = alts | concat: more -%}
+    {%- endif -%}
+  {%- endfor -%}
 {%- endif -%}
 {%- if alts and alts.size > 1 -%}
 {%- for alt in alts %}

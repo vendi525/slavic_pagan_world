@@ -1,0 +1,40 @@
+{%- comment -%}
+Home page for the languages that sell the English calendar (all but en and cs).
+All texts come from _data/i18n.yml. Used by <code>/index.html.
+{%- endcomment -%}
+{% include i18n.html %}
+{% assign calendar = site.data[t.products].first %}
+{% capture shop_url %}{{ prefix }}/shop/{% endcapture %}
+<section class="hero">
+  {% include product-gallery.html product=calendar link=shop_url picks=",0,3,5,9," eager=true %}
+  <div class="hero-text">
+    <h1>{{ t.calendar_title }}</h1>
+    <p class="hero-tagline">{{ t.calendar_tagline }}</p>
+    <p>{{ t.home_intro }}</p>
+    <a class="btn btn-primary" href="{{ shop_url }}">{{ t.calendar_promo_button }}</a>
+  </div>
+</section>
+
+<div class="section">{% include newsletter-box.html %}</div>
+
+{% if lang_posts.size > 0 %}
+<section class="section">
+  <h2>{{ t.from_wiki }}</h2>
+  {% if t.wiki_note %}<p class="wiki-note">{{ t.wiki_note }}</p>{% endif %}
+  <div class="card-grid">
+    {% for post in lang_posts limit:3 %}{% include post-card.html post=post %}{% endfor %}
+  </div>
+</section>
+{% endif %}
+
+<section class="section about-strip">
+  <h2 class="visually-hidden">{{ t.latest_video }}</h2>
+  {% assign video = site.data.latest_video %}
+  {% if video.id %}
+  {% include youtube.html id=video.id title=video.title image="/assets/images/latest-video.jpg" %}
+  <p class="video-caption">{{ t.latest_video_caption }} <a href="https://www.youtube.com/watch?v={{ video.id }}">{{ video.title }}</a></p>
+  {% else %}
+  {% include youtube.html playlist=site.data.links.youtube_videos title=t.latest_video %}
+  {% endif %}
+  <p><a href="{{ site.data.links.social[0].url }}">{{ t.follow_youtube }}</a></p>
+</section>

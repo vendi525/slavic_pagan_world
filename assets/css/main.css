@@ -181,24 +181,64 @@ a:hover { color: var(--accent-hover); }
   text-decoration: underline;
   text-underline-offset: 0.35em;
 }
-.language-switcher {
-  display: flex;
-  flex-wrap: wrap;
-  justify-content: center;
-  gap: 0 var(--space-1);
-  margin: 0;
-  padding: 0;
-  list-style: none;
-  font-size: 0.85rem;
+/* Note on pages whose articles are still in English */
+.wiki-note { color: var(--muted); font-style: italic; }
+
+/* Language menu: a dropdown in the header */
+.language-menu {
+  position: relative;
+  font-size: 0.9rem;
 }
-.language-switcher a {
-  display: inline-block;
-  padding: 0.4rem 0.25rem;
-  color: var(--muted);
+.language-menu summary {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  min-height: 2.75rem; /* comfortable tap size */
+  padding: 0.4rem 0.75rem;
+  border: 1px solid rgba(235, 203, 139, 0.45);
+  border-radius: var(--radius);
+  color: var(--accent);
+  cursor: pointer;
+  list-style: none;
+}
+.language-menu summary::-webkit-details-marker { display: none; }
+.language-menu summary::after {
+  content: "";
+  width: 0.45em;
+  height: 0.45em;
+  margin-left: 0.2rem;
+  border-right: 2px solid currentColor;
+  border-bottom: 2px solid currentColor;
+  transform: translateY(-0.15em) rotate(45deg);
+}
+.language-menu[open] summary::after { transform: translateY(0.1em) rotate(225deg); }
+.language-menu summary:hover, .language-menu[open] summary { color: var(--text); border-color: var(--accent); }
+.language-list {
+  position: absolute;
+  z-index: 20;
+  top: calc(100% + 0.35rem);
+  left: 50%;
+  transform: translateX(-50%);
+  min-width: 11rem;
+  max-height: 70vh;
+  overflow-y: auto;
+  margin: 0;
+  padding: 0.35rem 0;
+  border: 1px solid rgba(235, 203, 139, 0.45);
+  border-radius: var(--radius);
+  background: var(--surface);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.35);
+  list-style: none;
+  text-align: left;
+}
+.language-list a {
+  display: block;
+  padding: 0.5rem 1rem;
+  color: var(--text);
   text-decoration: none;
 }
-.language-switcher a:hover { color: var(--accent); }
-.language-switcher a[aria-current="true"] { color: var(--text); text-decoration: underline; text-underline-offset: 0.3em; }
+.language-list a:hover, .language-list a:focus-visible { background: var(--bg); color: var(--accent); }
+.language-list a[aria-current="true"] { color: var(--accent); font-weight: 600; }
 
 /* Buttons */
 .btn {
@@ -368,6 +408,7 @@ a:hover { color: var(--accent-hover); }
 @media (min-width: 48rem) {
   .page { padding-inline: var(--space-3); }
   .site-menu { column-gap: var(--space-3); }
+  .language-list { left: auto; right: 0; transform: none; }
   .site-header {
     flex-direction: row;
     justify-content: space-between;

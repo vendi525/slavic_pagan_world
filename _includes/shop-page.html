@@ -1,0 +1,40 @@
+{%- comment -%}
+Shop page for the languages that sell the English calendar (all but en and cs).
+All texts come from _data/i18n.yml; prices and Etsy links from _data/products.yml. Used by <code>/shop.html.
+{%- endcomment -%}
+{% include i18n.html %}
+{% assign calendar = site.data[t.products].first %}
+<section class="hero">
+  {% include product-gallery.html product=calendar picks=",0,3,5,9," eager=true %}
+  <div class="hero-text">
+    <h1>{{ t.calendar_title }}</h1>
+    <p class="hero-tagline">{{ t.calendar_tagline }}</p>
+    <p><strong>{{ t.english_edition }}</strong></p>
+    {% include buy-box.html product=calendar %}
+  </div>
+</section>
+
+<section class="section details">
+  <div>
+    <h2>{{ t.inside_title }}</h2>
+    <ul>
+      {% for item in t.inside_items %}<li>{{ item }}</li>
+      {% endfor %}
+    </ul>
+    <p>{{ t.inside_text }}</p>
+  </div>
+  <div>
+    <h2>{{ t.formats_title }}</h2>
+    <ul>
+      {% for item in t.format_items %}<li>{{ item }}</li>
+      {% endfor %}
+    </ul>
+  </div>
+</section>
+
+<section class="section buy-again">
+  <h2>{{ t.calendar_title }}</h2>
+  {% include buy-box.html product=calendar %}
+</section>
+
+<div class="section">{% include newsletter-box.html %}</div>

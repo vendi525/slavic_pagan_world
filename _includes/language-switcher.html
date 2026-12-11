@@ -1,15 +1,24 @@
 {%- include i18n.html -%}
-{%- comment -%} Links to this page in the other languages, or to that language's home page if there is no translation yet. {%- endcomment -%}
-<ul class="language-switcher" aria-label="{{ t.language_label }}">
+{%- comment -%}
+Language menu: a dropdown (works without JavaScript, it's a <details> element).
+Links to this page in each language, or to that language's home page if there is no translation yet.
+{%- endcomment -%}
+{%- assign current = site.data.languages | where: "code", lang | first -%}
+<details class="language-menu">
+  <summary aria-label="{{ t.language_label }}: {{ current.name }}"><span class="language-menu-icon" aria-hidden="true">🌐</span> {{ current.name }}</summary>
+  <ul class="language-list">
   {%- for language in site.data.languages %}
   {%- assign target = language.home -%}
   {%- if page.ref -%}
     {%- assign found = site.pages | where: "ref", page.ref | where: "lang", language.code | first -%}
     {%- if found -%}{%- assign target = found.url -%}{%- endif -%}
-  {%- elsif page.collection == "posts" or page.collection == "cs_posts" -%}
-    {%- if language.code == "cs" -%}{%- assign found = site.cs_posts | where: "slug", page.slug | first -%}{%- else -%}{%- assign found = site.posts | where: "slug", page.slug | first -%}{%- endif -%}
+  {%- elsif page.collection == "posts" or page.collection contains "_posts" -%}
+    {%- if language.code == site.lang -%}{%- assign lang_collection = "posts" -%}{%- else -%}{%- assign lang_collection = language.code | append: "_posts" -%}{%- endif -%}
+    {%- assign found = nil -%}
+    {%- if site[lang_collection] -%}{%- assign found = site[lang_collection] | where: "slug", page.slug | first -%}{%- endif -%}
     {%- if found -%}{%- assign target = found.url -%}{%- endif -%}
   {%- endif %}
-  <li><a href="{{ target }}" lang="{{ language.code }}" hreflang="{{ language.code }}"{% if language.code == lang %} aria-current="true"{% endif %}>{{ language.name }}</a></li>
+    <li><a href="{{ target }}" lang="{{ language.code }}" hreflang="{{ language.code }}"{% if language.code == lang %} aria-current="true"{% endif %}>{{ language.name }}</a></li>
   {%- endfor %}
-</ul>
+  </ul>
+</details>
