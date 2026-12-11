@@ -6,7 +6,7 @@ description: "How Slavic Pagan World handles cookies, analytics and newsletter d
 permalink: /privacy/
 ---
 
-Last updated: 10 November 2026
+Last updated: 11 December 2026
 
 ## Who runs this site
 
@@ -43,7 +43,7 @@ The shop buttons take you to Etsy. Orders, payments and shipping are handled the
 
 ## Hosting
 
-The site is hosted on GitHub Pages. Like most web hosts, GitHub may log your IP address for security. See [GitHub's privacy statement](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement).
+The site is hosted on Cloudflare Pages. Like most web hosts, Cloudflare may log your IP address for security. See [Cloudflare's privacy policy](https://www.cloudflare.com/privacypolicy/).
 
 ## Your rights
 

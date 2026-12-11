@@ -44,7 +44,7 @@ Tlačítka obchodu vedou na Etsy. Objednávky, platby a doprava se vyřizují ta
 
 ## Hosting
 
-Stránky běží na GitHub Pages. Jako většina webhostingů může GitHub z bezpečnostních důvodů zaznamenávat vaši IP adresu. Viz [prohlášení GitHubu o ochraně soukromí](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement).
+Stránky běží na Cloudflare Pages. Jako většina webhostingů může Cloudflare z bezpečnostních důvodů zaznamenávat vaši IP adresu. Viz [zásady ochrany soukromí Cloudflaru](https://www.cloudflare.com/privacypolicy/).
 
 ## Vaše práva
 
