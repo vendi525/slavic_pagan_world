@@ -28,7 +28,6 @@ jobs:
       - name: Ask Cloudflare Pages to rebuild
         # The deploy hook URL is saved as the repo secret CLOUDFLARE_DEPLOY_HOOK
         # (Cloudflare: slavic-pagan-world > Settings > Builds > Deploy hooks > "daily").
-        if: ${{ env.CF_HOOK != '' }}
         run: curl -fsS -X POST "$CF_HOOK"
         env:
           CF_HOOK: ${{ secrets.CLOUDFLARE_DEPLOY_HOOK }}
