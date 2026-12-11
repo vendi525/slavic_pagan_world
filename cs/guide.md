@@ -11,7 +11,16 @@ redirect_from:
 
 Průvodce ke kalendáři **Kolo Svaroga 2027 – staroslovanský kalendář**.
 
-<p class="guide-download"><a class="btn btn-download" href="/assets/guide/kolo-svaroga-2027-guide-cs.pdf" download>Stáhnout průvodce zdarma (PDF)</a></p>
+<div class="guide-download">
+  <div class="art-card product-gallery guide-preview">
+    <a href="/assets/guide/kolo-svaroga-2027-guide-cs.pdf"><img class="gallery-main" src="/assets/guide/kolo-svaroga-2027-guide-cs-1.webp" alt="Průvodce zdarma, strana 1: bohové, svátky a mýtické pojmy" loading="lazy"></a>
+    <ul class="gallery-thumbs">
+      <li><a href="/assets/guide/kolo-svaroga-2027-guide-cs-1.webp" aria-current="true"><img src="/assets/guide/kolo-svaroga-2027-guide-cs-1-thumb.webp" alt="Průvodce zdarma, strana 1: bohové, svátky a mýtické pojmy" loading="lazy"></a></li>
+      <li><a href="/assets/guide/kolo-svaroga-2027-guide-cs-2.webp"><img src="/assets/guide/kolo-svaroga-2027-guide-cs-2-thumb.webp" alt="Průvodce zdarma, strana 2: bohové, svátky a mýtické pojmy" loading="lazy"></a></li>
+    </ul>
+  </div>
+  <a class="btn btn-primary" href="/assets/guide/kolo-svaroga-2027-guide-cs.pdf" download>Stáhnout průvodce zdarma (PDF)</a>
+</div>
 
 ## Bohové
 

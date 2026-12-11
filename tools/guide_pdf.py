@@ -4,7 +4,8 @@ so the PDF always says the same as the page.
 Run from the site root after editing pages/guide.md or cs/guide.md:
     python3 tools/guide_pdf.py
 Needs: pip install pymupdf pillow numpy
-Writes: assets/guide/kolo-svaroga-2027-guide-en.pdf and ...-cs.pdf
+Writes: assets/guide/kolo-svaroga-2027-guide-en.pdf and ...-cs.pdf, plus preview
+images of each page (-1.webp, -1-thumb.webp, ...) for the guide pages.
 """
 import re, io, html, pathlib
 import numpy as np
@@ -30,6 +31,7 @@ LANGS = {
 
 def parse(md):
     front, body = md.split('---', 2)[1:]
+    body = re.sub(r'<div class="guide-download">.*?\n</div>\n', '', body, flags=re.S)  # the page's download box
     title = re.search(r'^title:\s*"(.*)"', front, re.M).group(1)
     intro, sections = [], []
     for line in body.strip().splitlines():
@@ -37,7 +39,7 @@ def parse(md):
             sections.append((line[3:].strip(), []))
         elif line.startswith('- ') and sections:
             sections[-1][1].append(line[2:].strip())
-        elif line.strip() and not sections and not line.startswith('<'):
+        elif line.strip() and not sections and not line.lstrip().startswith('<'):
             intro.append(line.strip())
     return title, ' '.join(intro), sections
 
@@ -128,6 +130,12 @@ def build(lang):
     path = OUT / f'kolo-svaroga-2027-guide-{lang}.pdf'
     out.subset_fonts()
     out.save(path, garbage=4, deflate=True)
+    for i, pg in enumerate(out):                     # preview images for the website
+        pix = pg.get_pixmap(dpi=110)
+        im = Image.frombytes('RGB', (pix.width, pix.height), pix.samples)
+        base = OUT / f'kolo-svaroga-2027-guide-{lang}-{i + 1}'
+        im.resize((900, round(900 * im.height / im.width)), Image.LANCZOS).save(f'{base}.webp', quality=82)
+        im.resize((240, round(240 * im.height / im.width)), Image.LANCZOS).save(f'{base}-thumb.webp', quality=80)
     print(path, len(out), 'pages', path.stat().st_size // 1024, 'KB')
 
 if __name__ == '__main__':

@@ -8,7 +8,16 @@ permalink: /guide/
 
 The guide to the **Kolo Svaroga 2027 Slavic pagan calendar**: who the Slavic gods are, what each pagan holiday celebrates, and what the mythic words in the monthly stories mean.
 
-<p class="guide-download"><a class="btn btn-download" href="/assets/guide/kolo-svaroga-2027-guide-en.pdf" download>Download the free guide (PDF)</a></p>
+<div class="guide-download">
+  <div class="art-card product-gallery guide-preview">
+    <a href="/assets/guide/kolo-svaroga-2027-guide-en.pdf"><img class="gallery-main" src="/assets/guide/kolo-svaroga-2027-guide-en-1.webp" alt="Free guide, page 1: the Slavic gods, holidays and mythic words" loading="lazy"></a>
+    <ul class="gallery-thumbs">
+      <li><a href="/assets/guide/kolo-svaroga-2027-guide-en-1.webp" aria-current="true"><img src="/assets/guide/kolo-svaroga-2027-guide-en-1-thumb.webp" alt="Free guide, page 1: the Slavic gods, holidays and mythic words" loading="lazy"></a></li>
+      <li><a href="/assets/guide/kolo-svaroga-2027-guide-en-2.webp"><img src="/assets/guide/kolo-svaroga-2027-guide-en-2-thumb.webp" alt="Free guide, page 2: the Slavic gods, holidays and mythic words" loading="lazy"></a></li>
+    </ul>
+  </div>
+  <a class="btn btn-primary" href="/assets/guide/kolo-svaroga-2027-guide-en.pdf" download>Download the free guide (PDF)</a>
+</div>
 
 ## Deities
 
