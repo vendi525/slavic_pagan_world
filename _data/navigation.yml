@@ -4,6 +4,8 @@ en:
     url: /
   - label: Calendar
     url: /calendar/
+  - label: Guide
+    url: /guide/
   - label: Shop
     url: /shop/
   - label: Slavic Pagan Wiki
@@ -15,6 +17,8 @@ cs:
     url: /cs/
   - label: Kalendář
     url: /cs/calendar/
+  - label: Průvodce
+    url: /cs/guide/
   - label: Obchod
     url: /cs/shop/
   - label: Slovanská pohanská wiki
