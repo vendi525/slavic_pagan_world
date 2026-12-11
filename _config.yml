@@ -23,10 +23,6 @@ defaults:
     values:
       image: /assets/images/calendar-2027/share-cover.jpg # used when shared
   - scope:
-      path: files
-    values:
-      sitemap: false # the old PDF stays reachable but isn't offered to search engines
-  - scope:
       path: ""
       type: posts
     values:
