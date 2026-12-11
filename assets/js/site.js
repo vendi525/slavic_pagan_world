@@ -75,6 +75,23 @@
     });
   });
 
+  // Messages in the page's language (html lang). Add a block for each new language.
+  var TEXT = {
+    en: {
+      thanks: "Thank you, you're signed up. If you don't see the email, check your spam folder and mark it as not spam.",
+      notConnected: "Signup isn't connected yet.",
+      sending: "Sending...",
+      error: "Something went wrong. Please try again."
+    },
+    cs: {
+      thanks: "Děkuji, jste přihlášeni. Pokud e-mail nevidíte, podívejte se do složky se spamem a označte ho jako „není spam“.",
+      notConnected: "Přihlašování zatím není propojené.",
+      sending: "Odesílám…",
+      error: "Něco se pokazilo. Zkuste to prosím znovu."
+    }
+  };
+  var text = TEXT[document.documentElement.lang] || TEXT.en;
+
   document.querySelectorAll("[data-newsletter]").forEach(function (form) {
     var status = form.querySelector(".newsletter-status");
     var button = form.querySelector("button");
@@ -84,26 +101,26 @@
       var endpoint = form.getAttribute("action");
 
       if (form.elements.website.value) {
-        status.textContent = "Thank you, you're signed up. If you don't see the email, check your spam folder and mark it as not spam.";
+        status.textContent = text.thanks;
         form.reset();
         return;
       }
       if (!endpoint) {
-        status.textContent = "Signup isn't connected yet.";
+        status.textContent = text.notConnected;
         return;
       }
 
       button.disabled = true;
-      status.textContent = "Sending...";
+      status.textContent = text.sending;
       fetch(endpoint, { method: "POST", body: new URLSearchParams(new FormData(form)) })
         .then(function (response) { return response.json(); })
         .then(function (result) {
           if (!result.ok) throw new Error("rejected");
-          status.textContent = "Thank you, you're signed up. If you don't see the email, check your spam folder and mark it as not spam.";
+          status.textContent = text.thanks;
           form.reset();
         })
         .catch(function () {
-          status.textContent = "Something went wrong. Please try again.";
+          status.textContent = text.error;
         })
         .finally(function () { button.disabled = false; });
     });

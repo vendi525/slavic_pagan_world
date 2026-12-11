@@ -1,0 +1,9 @@
+{%- comment -%}
+Sets, for the page being built: lang (en, cs...), t (its texts from _data/i18n.yml),
+prefix (its URL folder, "" for English) and lang_posts (its articles, newest first).
+Include it before using any of these.
+{%- endcomment -%}
+{%- assign lang = page.lang | default: site.lang -%}
+{%- assign t = site.data.i18n[lang] | default: site.data.i18n.en -%}
+{%- assign prefix = t.prefix -%}
+{%- if lang == "cs" -%}{%- assign lang_posts = site.cs_posts | sort: "date" | reverse -%}{%- else -%}{%- assign lang_posts = site.posts -%}{%- endif -%}

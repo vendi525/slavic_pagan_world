@@ -1,11 +1,23 @@
-# The main menu.
-- label: Home
-  url: /
-- label: Calendar
-  url: /calendar/
-- label: Shop
-  url: /shop/
-- label: Slavic Pagan Wiki
-  url: /wiki/
-- label: Newsletter
-  url: /newsletter/
+# The main menu, per language.
+en:
+  - label: Home
+    url: /
+  - label: Calendar
+    url: /calendar/
+  - label: Shop
+    url: /shop/
+  - label: Slavic Pagan Wiki
+    url: /wiki/
+  - label: Newsletter
+    url: /newsletter/
+cs:
+  - label: Domů
+    url: /cs/
+  - label: Kalendář
+    url: /cs/calendar/
+  - label: Obchod
+    url: /cs/shop/
+  - label: Slovanská pohanská wiki
+    url: /cs/wiki/
+  - label: Newsletter
+    url: /cs/newsletter/

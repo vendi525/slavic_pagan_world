@@ -1,23 +1,25 @@
+{%- include i18n.html -%}
 {% comment %} Signups are saved to a Google Sheet, see tools/newsletter-sheet.gs. {% endcomment %}
 <section class="newsletter-box{% if include.compact %} newsletter-box-compact{% endif %}">
-  <h2 class="newsletter-title">🍄 Slavic holidays and old stories by email</h2>
+  <h2 class="newsletter-title">{{ t.newsletter_title }}</h2>
   <ul class="newsletter-perks">
-    <li>Upcoming Slavic holidays, once a month</li>
-    <li>One short old story a week, a parable or a myth, to sit with</li>
+    {% for perk in t.newsletter_perks %}<li>{{ perk }}</li>
+    {% endfor %}
   </ul>
+  {% if t.newsletter_note != "" %}<p class="newsletter-note">{{ t.newsletter_note }}</p>{% endif %}
   <form class="newsletter-form" method="post" data-newsletter{% if site.newsletter_endpoint != "" %} action="{{ site.newsletter_endpoint }}"{% endif %}>
     <label class="newsletter-email">
-      <span class="visually-hidden">Email address</span>
-      <input type="email" name="email" placeholder="Your email" autocomplete="email" required>
+      <span class="visually-hidden">{{ t.newsletter_email }}</span>
+      <input type="email" name="email" placeholder="{{ t.newsletter_placeholder }}" autocomplete="email" required>
     </label>
-    <button class="btn btn-primary" type="submit">Sign up</button>
+    <button class="btn btn-primary" type="submit">{{ t.newsletter_button }}</button>
     <label class="newsletter-website" aria-hidden="true">
       Website
       <input type="text" name="website" tabindex="-1" autocomplete="off">
     </label>
     <label class="newsletter-consent">
       <input type="checkbox" name="consent" value="yes" required>
-      <span>Send me the upcoming Slavic holidays once a month and a short old story once a week. I can unsubscribe anytime using the link in any email. <a href="/privacy/">Privacy</a></span>
+      <span>{{ t.newsletter_consent }} <a href="{{ prefix }}/privacy/">{{ t.privacy }}</a></span>
     </label>
     <p class="newsletter-status" role="status"></p>
   </form>

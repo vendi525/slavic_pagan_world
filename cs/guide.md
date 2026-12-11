@@ -1,8 +1,12 @@
 ---
+ref: guide
+lang: cs
 layout: page
 title: "Průvodce bohy a svátky"
 description: "Průvodce ke kalendáři Kolo Svaroga 2027: staroslovanští bohové, české lidové svátky a mýtické pojmy."
-permalink: /pruvodce/
+permalink: /cs/guide/
+redirect_from:
+  - /pruvodce/ # the first Czech guide URL; keep this redirect forever
 ---
 
 Průvodce ke kalendáři **Kolo Svaroga 2027 – staroslovanský kalendář**.
@@ -43,3 +47,5 @@ Průvodce ke kalendáři **Kolo Svaroga 2027 – staroslovanský kalendář**.
 - **Železná země:** Označení listopadové zmrzlé půdy, která je už příliš tvrdá na orbu.
 - **Strážkyně klíčů:** Přízvisko kukačky, poselkyně, která létá mezi naším světem a Irijem.
 - **Zimní slunce:** Bledé, nehřejivé světlo, které ukoval Svarog, aby provázelo svět temnými měsíci.
+
+[Prohlédnout kalendář Kolo Svaroga 2027](/cs/calendar/)

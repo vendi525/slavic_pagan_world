@@ -1,4 +1,5 @@
-{% assign items = site.posts | where: "topic", include.topic | sort: "heading" %}
+{%- include i18n.html -%}
+{% assign items = lang_posts | where: "topic", include.topic | sort: "heading" %}
 {% if items.size > 0 %}
 <ul class="wiki-list">
   {% for post in items %}
@@ -9,5 +10,5 @@
   {% endfor %}
 </ul>
 {% else %}
-<p>New articles coming soon.</p>
+<p>{{ t.wiki_empty }}</p>
 {% endif %}

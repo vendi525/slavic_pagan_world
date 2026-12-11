@@ -1,16 +1,17 @@
+{%- include i18n.html -%}
 <footer class="site-footer">
   <div class="site-footer-inner">
     {% unless page.footer_signup == false %}{% include newsletter-box.html compact=true %}{% endunless %}
-    <ul class="footer-links" aria-label="Find me elsewhere">
+    <ul class="footer-links" aria-label="{{ t.find_me }}">
       {% for item in site.data.links.social %}
       <li><a href="{{ item.url }}">{{ item.label }}</a></li>
       {% endfor %}
     </ul>
-    <ul class="footer-links footer-links-small" aria-label="Legal">
-      {% for item in site.data.links.legal %}
+    <ul class="footer-links footer-links-small" aria-label="{{ t.legal_label }}">
+      {% for item in site.data.links.legal[lang] %}
       <li><a href="{{ item.url }}">{{ item.label }}</a></li>
       {% endfor %}
-      <li><button class="link-button" type="button" data-cookie-settings>Cookie settings</button></li>
+      <li><button class="link-button" type="button" data-cookie-settings>{{ t.cookie_settings }}</button></li>
     </ul>
   </div>
 </footer>

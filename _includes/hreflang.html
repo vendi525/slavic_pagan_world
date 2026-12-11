@@ -1,0 +1,21 @@
+{%- include i18n.html -%}
+{%- comment -%}
+Links each page to its translations, for search engines.
+Pages: give the same "ref:" to every language version (e.g. ref: guide).
+Articles: matched by slug across _posts/ and _cs_posts/.
+{%- endcomment -%}
+{%- assign alts = nil -%}
+{%- if page.ref -%}
+  {%- assign alts = site.pages | where: "ref", page.ref -%}
+{%- elsif page.collection == "posts" or page.collection == "cs_posts" -%}
+  {%- assign en_alt = site.posts | where: "slug", page.slug -%}
+  {%- assign cs_alt = site.cs_posts | where: "slug", page.slug -%}
+  {%- assign alts = en_alt | concat: cs_alt -%}
+{%- endif -%}
+{%- if alts and alts.size > 1 -%}
+{%- for alt in alts %}
+  <link rel="alternate" hreflang="{{ alt.lang }}" href="{{ alt.url | absolute_url }}">
+  {%- if alt.lang == site.lang %}
+  <link rel="alternate" hreflang="x-default" href="{{ alt.url | absolute_url }}">{%- endif -%}
+{%- endfor -%}
+{%- endif -%}

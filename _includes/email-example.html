@@ -1,6 +1,7 @@
 {% comment %} A sample letter (holiday week), shown on the Newsletter page. Content only, no links. {% endcomment %}
+{%- include i18n.html -%}
 <section class="email-example" aria-labelledby="email-example-title">
-  <h2 id="email-example-title">What a letter looks like</h2>
+  <h2 id="email-example-title">{{ t.email_example_title }}</h2>
   <div class="email-sample">
     <p class="email-subject">December Slavic pagan holidays</p>
     <p>Hi lovely soul,</p>

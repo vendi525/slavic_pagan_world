@@ -1,0 +1,3 @@
+{%- comment -%} A date in the page's language. Use: {% include date.html date=page.date %} (after i18n.html). {%- endcomment -%}
+{%- assign m = include.date | date: "%-m" | minus: 1 -%}
+{%- if t.date_style == "cs" -%}{{ include.date | date: "%-d" }}. {{ t.months[m] }} {{ include.date | date: "%Y" }}{%- else -%}{{ include.date | date: "%-d" }} {{ t.months[m] }} {{ include.date | date: "%Y" }}{%- endif -%}

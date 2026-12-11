@@ -1,11 +1,12 @@
-<!DOCTYPE html>
-<html lang="en">
+{% include i18n.html %}<!DOCTYPE html>
+<html lang="{{ lang }}">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   {% seo %}
   {% if page.noindex %}<meta name="robots" content="noindex">{% endif %}
   <link rel="preload" href="/assets/fonts/metamorphous-latin.woff2" as="font" type="font/woff2" crossorigin>
+  {%- include hreflang.html %}
   {% feed_meta %}
   {% if page.structured_data %}{% include product-schema.html %}{% endif %}
   <link rel="stylesheet" href="/assets/css/main.css">

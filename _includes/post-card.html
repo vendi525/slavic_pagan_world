@@ -1,3 +1,4 @@
+{%- include i18n.html -%}
 {% if include.post.image %}{% assign card_image = include.post.image | replace: ".jpg", ".webp" %}{% else %}{% assign card_image = nil %}{% endif %}
-{% assign post_date = include.post.date | date: "%-d %B %Y" %}
-{% include article-card.html url=include.post.url image=card_image image_alt=include.post.image_alt category=include.post.topic date=post_date title=include.post.heading intro=include.post.description %}
+{% capture post_date %}{% include date.html date=include.post.date %}{% endcapture %}{% assign topic_label = t.topics[include.post.topic] | default: include.post.topic %}
+{% include article-card.html url=include.post.url image=card_image image_alt=include.post.image_alt category=topic_label date=post_date title=include.post.heading intro=include.post.description %}

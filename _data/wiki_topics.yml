@@ -1,6 +1,18 @@
-- label: Holidays
-  url: /wiki/holidays/
-- label: Gods
-  url: /wiki/gods/
-# - label: Rituals   (add back once there are ritual articles)
-#   url: /wiki/rituals/
+# Wiki topics, per language. key matches "topic:" in the articles; label is what visitors see.
+en:
+  - key: Holidays
+    label: Holidays
+    url: /wiki/holidays/
+  - key: Gods
+    label: Gods
+    url: /wiki/gods/
+  # - key: Rituals   (add back once there are ritual articles)
+  #   label: Rituals
+  #   url: /wiki/rituals/
+cs:
+  - key: Holidays
+    label: Svátky
+    url: /cs/wiki/holidays/
+  - key: Gods
+    label: Bohové
+    url: /cs/wiki/gods/

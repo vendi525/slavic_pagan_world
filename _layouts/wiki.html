@@ -1,11 +1,11 @@
 ---
 layout: default
 ---
-<h1>{% if page.topic %}Slavic {{ page.topic }}{% else %}Slavic Pagan Wiki{% endif %}</h1>
-<nav aria-label="Wiki topics">
+{% include i18n.html %}<h1>{% if page.topic %}{% if t.wiki_topic_titles %}{{ t.wiki_topic_titles[page.topic] }}{% else %}{{ t.wiki_topic_title | replace: "%s", page.topic }}{% endif %}{% else %}{{ t.wiki_title }}{% endif %}</h1>
+<nav aria-label="{{ t.wiki_topics_label }}">
   <ul class="topic-menu">
-    <li><a href="/wiki/"{% if page.url == "/wiki/" %} aria-current="page"{% endif %}>All</a></li>
-    {% for topic in site.data.wiki_topics %}
+    {% capture wiki_home %}{{ prefix }}/wiki/{% endcapture %}<li><a href="{{ wiki_home }}"{% if page.url == wiki_home %} aria-current="page"{% endif %}>{{ t.wiki_all }}</a></li>
+    {% for topic in site.data.wiki_topics[lang] %}
     <li><a href="{{ topic.url }}"{% if page.url == topic.url %} aria-current="page"{% endif %}>{{ topic.label }}</a></li>
     {% endfor %}
   </ul>
@@ -14,10 +14,10 @@ layout: default
 {% if page.topic %}
   {% include wiki-list.html topic=page.topic %}
 {% else %}
-  {% for topic in site.data.wiki_topics %}
+  {% for topic in site.data.wiki_topics[lang] %}
   <section>
     <h2><a href="{{ topic.url }}">{{ topic.label }}</a></h2>
-    {% include wiki-list.html topic=topic.label %}
+    {% include wiki-list.html topic=topic.key %}
   </section>
   {% endfor %}
 {% endif %}

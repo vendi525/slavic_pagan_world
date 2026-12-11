@@ -1,10 +1,12 @@
+{%- include i18n.html -%}
 <header class="site-header">
-  <a class="site-name" href="/">{{ site.title }}</a>
-  <nav aria-label="Main menu">
+  <a class="site-name" href="{{ prefix }}/">{{ site.title }}</a>
+  <nav aria-label="{{ t.menu_label }}">
     <ul class="site-menu">
-      {% for item in site.data.navigation %}
+      {% for item in site.data.navigation[lang] %}
       <li><a href="{{ item.url }}"{% if page.url == item.url %} aria-current="page"{% endif %}>{{ item.label }}</a></li>
       {% endfor %}
     </ul>
   </nav>
+  {% include language-switcher.html %}
 </header>

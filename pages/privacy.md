@@ -1,4 +1,5 @@
 ---
+ref: privacy # the same ref links the translations of this page
 layout: page
 title: Privacy
 description: "How Slavic Pagan World handles cookies, analytics and newsletter data."

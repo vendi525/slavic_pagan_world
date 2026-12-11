@@ -1,0 +1,8 @@
+# Languages of the site, in the order of the language switcher.
+# home: the language's home page. name: shown in the switcher, in its own language.
+- code: en
+  name: English
+  home: /
+- code: cs
+  name: Čeština
+  home: /cs/

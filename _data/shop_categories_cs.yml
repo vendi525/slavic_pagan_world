@@ -1,0 +1,10 @@
+# Czech labels for shop_categories.yml. Keep the ids and "visible" the same as there.
+- id: calendars
+  label: Kalendáře
+  visible: true
+- id: embroidery
+  label: Výšivky
+  visible: false
+- id: colouring
+  label: Omalovánky
+  visible: false

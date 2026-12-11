@@ -1,4 +1,5 @@
 ---
+ref: guide # the same ref links the translations of this page
 layout: page
 title: "Guide to the Slavic Gods and Pagan Holidays"
 description: "The free guide to the Kolo Svaroga 2027 Slavic pagan calendar: the Slavic gods, the pagan holidays of the old Slavic year, and the myths and symbols behind them."

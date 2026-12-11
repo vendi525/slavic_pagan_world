@@ -1,0 +1,15 @@
+{%- include i18n.html -%}
+{%- comment -%} Links to this page in the other languages, or to that language's home page if there is no translation yet. {%- endcomment -%}
+<ul class="language-switcher" aria-label="{{ t.language_label }}">
+  {%- for language in site.data.languages %}
+  {%- assign target = language.home -%}
+  {%- if page.ref -%}
+    {%- assign found = site.pages | where: "ref", page.ref | where: "lang", language.code | first -%}
+    {%- if found -%}{%- assign target = found.url -%}{%- endif -%}
+  {%- elsif page.collection == "posts" or page.collection == "cs_posts" -%}
+    {%- if language.code == "cs" -%}{%- assign found = site.cs_posts | where: "slug", page.slug | first -%}{%- else -%}{%- assign found = site.posts | where: "slug", page.slug | first -%}{%- endif -%}
+    {%- if found -%}{%- assign target = found.url -%}{%- endif -%}
+  {%- endif %}
+  <li><a href="{{ target }}" lang="{{ language.code }}" hreflang="{{ language.code }}"{% if language.code == lang %} aria-current="true"{% endif %}>{{ language.name }}</a></li>
+  {%- endfor %}
+</ul>

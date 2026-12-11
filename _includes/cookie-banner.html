@@ -1,7 +1,8 @@
-<div id="cookie-banner" class="cookie-banner" role="region" aria-label="Cookie choice" hidden>
-  <p>Are you okay with cookies? <a href="/privacy/">Privacy</a></p>
+{%- include i18n.html -%}
+<div id="cookie-banner" class="cookie-banner" role="region" aria-label="{{ t.cookie_label }}" hidden>
+  <p>{{ t.cookie_question }} <a href="{{ prefix }}/privacy/">{{ t.privacy }}</a></p>
   <div class="cookie-buttons">
-    <button class="btn btn-primary" id="accept-cookies" type="button">It's fine</button>
-    <button class="btn btn-secondary" id="reject-cookies" type="button">Sadly, no</button>
+    <button class="btn btn-primary" id="accept-cookies" type="button">{{ t.cookie_yes }}</button>
+    <button class="btn btn-secondary" id="reject-cookies" type="button">{{ t.cookie_no }}</button>
   </div>
 </div>

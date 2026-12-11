@@ -1,0 +1,14 @@
+# Czech shop. Same fields as products.yml.
+# The Czech calendar isn't on sale yet: no formats, so no buy buttons; the "tag" shows on the picture.
+# When it goes on sale, add formats (label, price, button_label, etsy_url) like in products.yml.
+- title: Kolo Svaroga 2027 – staroslovanský kalendář
+  category: calendars
+  tag: Připravujeme
+  image: /assets/images/calendar-2027-cs/cover.webp
+  image_alt: Obálka kalendáře Kolo Svaroga 2027 s listovým věncem a houbami
+  gallery: calendar_pages_cs
+  description: "Staroslovanský rok: 12 měsíců se svátky, mýty a příběhy."
+  button_label: Prohlédnout kalendář
+  url: /cs/calendar/
+  price_currency: EUR
+  formats: []

@@ -2,6 +2,8 @@ title: Slavic Pagan World
 tagline: Slavic pagan calendar, myths and holidays
 description: "A Slavic pagan calendar with myths and stories, plus a wiki of Slavic holidays, gods and rituals."
 url: https://slavicpaganworld.com
+lang: en
+locale: en_US
 baseurl: "" # set on purpose, otherwise GitHub Pages tooling can guess a wrong path
 markdown: kramdown
 timezone: Europe/Ljubljana # articles with a future date stay hidden until that day
@@ -9,6 +11,7 @@ plugins:
   - jekyll-feed
   - jekyll-seo-tag
   - jekyll-sitemap
+  - jekyll-redirect-from # old URLs that moved, e.g. /pruvodce/ -> /cs/guide/
 newsletter_endpoint: "https://script.google.com/macros/s/AKfycbxEVLCJFKEjDWVRIVebPwnLEn1mYXCuTCqgkHF6QuWbbL54Tlvnkm8eqZl4d-GOTH88mQ/exec"
 exclude:
   - README.md
@@ -17,11 +20,18 @@ exclude:
   - vendor
   - tools
 permalink: /wiki/:title/
+# Czech articles: _cs_posts/, same file names and slugs as the English ones in _posts/.
+# URL: /cs/wiki/<english-slug>/
+collections:
+  cs_posts:
+    output: true
+    permalink: /cs/wiki/:title/
 defaults:
   - scope:
       path: ""
     values:
       image: /assets/images/calendar-2027/share-cover.jpg # used when shared
+      lang: en # Czech pages and articles get "cs" below
   - scope:
       path: ""
       type: posts
@@ -29,3 +39,19 @@ defaults:
       layout: post
       author: Iza
       footer_signup: false # articles end with their own signup box
+  # Czech: every page in cs/ and every article in _cs_posts/
+  - scope:
+      path: cs
+    values:
+      lang: cs
+      locale: cs_CZ
+      image: /assets/images/calendar-2027-cs/share-cover.jpg
+  - scope:
+      path: ""
+      type: cs_posts
+    values:
+      layout: post
+      author: Iza
+      footer_signup: false
+      lang: cs
+      locale: cs_CZ

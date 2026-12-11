@@ -1,0 +1,95 @@
+# Text used by the layouts and includes, per language.
+# To add a language: copy the "cs" block, give it the new code, translate the values,
+# and add the language to _data/languages.yml.
+en:
+  prefix: ""                 # URL folder of this language ("" = site root)
+  products: products         # file in _data with this language's shop
+  shop_categories: shop_categories
+  months: [January, February, March, April, May, June, July, August, September, October, November, December]
+  date_style: dmy            # 9 November 2026
+  menu_label: Main menu
+  language_label: Language
+  topics:
+    Gods: Gods
+    Holidays: Holidays
+    Rituals: Rituals
+  wiki_title: Slavic Pagan Wiki
+  wiki_topic_title: "Slavic %s"
+  wiki_all: All
+  wiki_topics_label: Wiki topics
+  wiki_empty: New articles coming soon.
+  sources: Sources
+  source: Source
+  save_pinterest: Save to Pinterest
+  read_next: Read next
+  from_wiki: From the Slavic Pagan Wiki
+  calendar_promo: Every Slavic holiday of the year, with myths and stories.
+  calendar_promo_button: See the calendar
+  find_me: Find me elsewhere
+  legal_label: Legal
+  privacy: Privacy
+  cookie_settings: Cookie settings
+  cookie_question: Are you okay with cookies?
+  cookie_yes: It's fine
+  cookie_no: Sadly, no
+  cookie_label: Cookie choice
+  play_video: ▶ Play video
+  video_note: Loads from YouTube
+  newsletter_title: 🍄 Slavic holidays and old stories by email
+  newsletter_perks:
+    - Upcoming Slavic holidays, once a month
+    - One short old story a week, a parable or a myth, to sit with
+  newsletter_note: ""
+  newsletter_email: Email address
+  newsletter_placeholder: Your email
+  newsletter_button: Sign up
+  email_example_title: What a letter looks like
+  newsletter_consent: Send me the upcoming Slavic holidays once a month and a short old story once a week. I can unsubscribe anytime using the link in any email.
+cs:
+  prefix: /cs
+  products: products_cs
+  shop_categories: shop_categories_cs
+  months: [ledna, února, března, dubna, května, června, července, srpna, září, října, listopadu, prosince]
+  date_style: cs             # 9. listopadu 2026
+  menu_label: Hlavní nabídka
+  language_label: Jazyk
+  topics:
+    Gods: Bohové
+    Holidays: Svátky
+    Rituals: Obřady
+  wiki_title: Slovanská pohanská wiki
+  wiki_topic_title: "Slovanští %s"
+  wiki_topic_titles:          # full headings, because Czech adjectives change with the noun
+    Gods: Slovanští bohové
+    Holidays: Slovanské svátky
+    Rituals: Slovanské obřady
+  wiki_all: Vše
+  wiki_topics_label: Témata wiki
+  wiki_empty: Nové články brzy přibudou.
+  sources: Prameny
+  source: Pramen
+  save_pinterest: Uložit na Pinterest
+  read_next: Čtěte dál
+  from_wiki: Ze Slovanské pohanské wiki
+  calendar_promo: Všechny staroslovanské svátky roku, s mýty a příběhy. Česká verze kalendáře brzy vyjde.
+  calendar_promo_button: Prohlédnout kalendář
+  find_me: Najdete mě také
+  legal_label: Právní informace
+  privacy: Ochrana soukromí
+  cookie_settings: Nastavení cookies
+  cookie_question: Souhlasíte s cookies?
+  cookie_yes: Ano, souhlasím
+  cookie_no: Raději ne
+  cookie_label: Volba cookies
+  play_video: ▶ Přehrát video
+  video_note: Video se načte z YouTube (v angličtině)
+  newsletter_title: 🍄 Slovanské svátky a staré příběhy e-mailem
+  newsletter_perks:
+    - Nadcházející slovanské svátky, jednou měsíčně
+    - Jeden krátký starý příběh týdně, podobenství nebo mýtus k zamyšlení
+  newsletter_note: E-maily zatím posílám jen v angličtině.
+  newsletter_email: E-mailová adresa
+  newsletter_placeholder: Váš e-mail
+  newsletter_button: Přihlásit se
+  email_example_title: Ukázka e-mailu (v angličtině)
+  newsletter_consent: Posílejte mi jednou měsíčně nadcházející slovanské svátky a jednou týdně krátký starý příběh (v angličtině). Odhlásit se mohu kdykoli odkazem v každém e-mailu.
